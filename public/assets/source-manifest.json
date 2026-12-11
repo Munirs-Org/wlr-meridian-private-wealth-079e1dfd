@@ -1,0 +1,120 @@
+{
+  "version": "1.0.0",
+  "totalAssets": 19,
+  "assets": [
+    {
+      "slot": "01-643028vz1uhzjmiqahwmifvukpv-j5wq9nyx1wunbykwcnopp-1ynj09a84sfaocd6u80chmvabgcmqwjmbpddyq9g48i22zrgudyvscotkjbhgpnp0slp0s9zonysve-bqa-cr2hlapxmptot6tbr1iuwl8qwck4zrkt-rzme7dysws0k8o5smt2kg6c7mo-3d5d08e38388",
+      "targetFile": "/assets/images/01-643028vz1uhzjmiqahwmifvukpv-j5wq9nyx1wunbykwcnopp-1ynj09a84sfaocd6u80chmvabgcmqwjmbpddyq9g48i22zrgudyvscotkjbhgpnp0slp0s9zonysve-bqa-cr2hlapxmptot6tbr1iuwl8qwck4zrkt-rzme7dysws0k8o5smt2kg6c7mo-3d5d08e38388.jpg",
+      "sourceFile": "website-images/01-643028vz1uhzjmiqahwmifvukpv-j5wq9nyx1wunbykwcnopp-1ynj09a84sfaocd6u80chmvabgcmqwjmbpddyq9g48i22zrgudyvscotkjbhgpnp0slp0s9zonysve-bqa-cr2hlapxmptot6tbr1iuwl8qwck4zrkt-rzme7dysws0k8o5smt2kg6c7mo-3d5d08e38388.jpg",
+      "sha256": "3d5d08e38388d59794b74ad87d692b1f2c241248e965d92975620d9464bdd10f"
+    },
+    {
+      "slot": "02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82",
+      "targetFile": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "sourceFile": "website-images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "sha256": "088c33b1ff82f27c909fc08b339028effd8dce8da82ffddc07a8a932660e9f06"
+    },
+    {
+      "slot": "03-vb6gi-bzauxkke9wsspv2nnal8agtsv4f9arcn-28r3qitbanypdscuslbhy8yxmzo9toavloavd8vxoz8zr-36o2k5lzqx3zjqmas7k-kdle71imp2qeud1oq0gpfwkxhhqm2-jucwqxumqaeakkbgyvlpkfkkguvquf75z7f6ktrrdq-oh4b162wiiwhgm-f22e169c416c",
+      "targetFile": "/assets/images/03-vb6gi-bzauxkke9wsspv2nnal8agtsv4f9arcn-28r3qitbanypdscuslbhy8yxmzo9toavloavd8vxoz8zr-36o2k5lzqx3zjqmas7k-kdle71imp2qeud1oq0gpfwkxhhqm2-jucwqxumqaeakkbgyvlpkfkkguvquf75z7f6ktrrdq-oh4b162wiiwhgm-f22e169c416c.jpg",
+      "sourceFile": "website-images/03-vb6gi-bzauxkke9wsspv2nnal8agtsv4f9arcn-28r3qitbanypdscuslbhy8yxmzo9toavloavd8vxoz8zr-36o2k5lzqx3zjqmas7k-kdle71imp2qeud1oq0gpfwkxhhqm2-jucwqxumqaeakkbgyvlpkfkkguvquf75z7f6ktrrdq-oh4b162wiiwhgm-f22e169c416c.jpg",
+      "sha256": "f22e169c416ca461602ec6cca5e2842ff0f17fb3c5bdf27996ade2bc60f84ff8"
+    },
+    {
+      "slot": "04-hr-7ywny38d9knwr6cwewr-rp9z-w85capvncjenn4ysms4jzcu-pzo1zgp6xuviwpzbs8rc8fso4qkhzuilbouvmgsft7icyg6wifv8apfanuucpmwtdoyjyjokbl-h-opoystd6ltljvggek6jjuiz-kzvbjz1lwk8ppbf1ywjkdkyvccm5irfcowx8pg-a46fc185d498",
+      "targetFile": "/assets/images/04-hr-7ywny38d9knwr6cwewr-rp9z-w85capvncjenn4ysms4jzcu-pzo1zgp6xuviwpzbs8rc8fso4qkhzuilbouvmgsft7icyg6wifv8apfanuucpmwtdoyjyjokbl-h-opoystd6ltljvggek6jjuiz-kzvbjz1lwk8ppbf1ywjkdkyvccm5irfcowx8pg-a46fc185d498.jpg",
+      "sourceFile": "website-images/04-hr-7ywny38d9knwr6cwewr-rp9z-w85capvncjenn4ysms4jzcu-pzo1zgp6xuviwpzbs8rc8fso4qkhzuilbouvmgsft7icyg6wifv8apfanuucpmwtdoyjyjokbl-h-opoystd6ltljvggek6jjuiz-kzvbjz1lwk8ppbf1ywjkdkyvccm5irfcowx8pg-a46fc185d498.jpg",
+      "sha256": "a46fc185d498b74ca0eae22bf4e2342c5603116cb747630bf482d7700ed464a4"
+    },
+    {
+      "slot": "about__hero__background",
+      "targetFile": "/assets/images/about__hero__background.jpg",
+      "sourceFile": "website-images/about__hero__background.jpg",
+      "sha256": "550b9a5a8a6c6f9f066854420fffec99fa7d12bf86407f85aacd2fa990df43a4"
+    },
+    {
+      "slot": "advisory-services__hero__background",
+      "targetFile": "/assets/images/advisory-services__hero__background.jpg",
+      "sourceFile": "website-images/advisory-services__hero__background.jpg",
+      "sha256": "9e917cf2f9effb4aac777904b313a4d76e4d4ec17ab4a8e12c0844f6e699d55f"
+    },
+    {
+      "slot": "blog__hero__background",
+      "targetFile": "/assets/images/blog__hero__background.jpg",
+      "sourceFile": "website-images/blog__hero__background.jpg",
+      "sha256": "6c887ff489197577dacf345fcf7a5dd1c598be6555e8f8e4030427da414ef531"
+    },
+    {
+      "slot": "blog__product-grid__card-image",
+      "targetFile": "/assets/images/blog__product-grid__card-image.jpg",
+      "sourceFile": "website-images/blog__product-grid__card-image.jpg",
+      "sha256": "2e50f730211f16ae9fbfe13d7b0e3c41dc99f89981a516e71978d9c50b32cfda"
+    },
+    {
+      "slot": "contact__hero__background",
+      "targetFile": "/assets/images/contact__hero__background.jpg",
+      "sourceFile": "website-images/contact__hero__background.jpg",
+      "sha256": "60712b19ad0b9b7faad462e53c8fd3275d067a8d630d81e9f3b072bf64076044"
+    },
+    {
+      "slot": "home__product-grid__card-image-4",
+      "targetFile": "/assets/images/home__product-grid__card-image-4.jpg",
+      "sourceFile": "website-images/home__product-grid__card-image-4.jpg",
+      "sha256": "4b8ac39cd0a68fb541a8300713000a47b4c0daf24e0e63ee6f497f179f2645c0"
+    },
+    {
+      "slot": "our-approach__features-2__card-image",
+      "targetFile": "/assets/images/our-approach__features-2__card-image.jpg",
+      "sourceFile": "website-images/our-approach__features-2__card-image.jpg",
+      "sha256": "1cfebda14280496a5f4dfbffa0b651f6be6faa087cf11e1905ac44658f46ed38"
+    },
+    {
+      "slot": "our-approach__hero__background",
+      "targetFile": "/assets/images/our-approach__hero__background.jpg",
+      "sourceFile": "website-images/our-approach__hero__background.jpg",
+      "sha256": "191726aed56cd8bc28bc08a01acf5349dcd6118a4916e732b14855485c3f983b"
+    },
+    {
+      "slot": "private-consultation__hero__background",
+      "targetFile": "/assets/images/private-consultation__hero__background.jpg",
+      "sourceFile": "website-images/private-consultation__hero__background.jpg",
+      "sha256": "73f48a47d40c0258f6c2fb13c207e5d56f8e6246d0fbeabb45813cbe715258a1"
+    },
+    {
+      "slot": "service-areas__hero__background",
+      "targetFile": "/assets/images/service-areas__hero__background.jpg",
+      "sourceFile": "website-images/service-areas__hero__background.jpg",
+      "sha256": "acb6f5f9247505981afdafff2094215c31e7d778d73b5e5c620459e1d100ee53"
+    },
+    {
+      "slot": "service-areas__product-grid__card-image",
+      "targetFile": "/assets/images/service-areas__product-grid__card-image.jpg",
+      "sourceFile": "website-images/service-areas__product-grid__card-image.jpg",
+      "sha256": "df2a113c06f98da277d80ffdcf478b0d014fd07952e80c4c687b332b3c2d7028"
+    },
+    {
+      "slot": "who-we-serve__hero__background",
+      "targetFile": "/assets/images/who-we-serve__hero__background.jpg",
+      "sourceFile": "website-images/who-we-serve__hero__background.jpg",
+      "sha256": "03bbd0a29d6bde3652ee6043ca1bbc5e1be76fc1ee9064804ce12100d0f92a58"
+    },
+    {
+      "slot": "who-we-serve__product-grid__card-image-2",
+      "targetFile": "/assets/images/who-we-serve__product-grid__card-image-2.jpg",
+      "sourceFile": "website-images/who-we-serve__product-grid__card-image-2.jpg",
+      "sha256": "75c26bb4992c3bd45ae90d514bdf1e24bf12b10ff41b7926a3bafa124c1100af"
+    },
+    {
+      "slot": "who-we-serve__product-grid__card-image-3",
+      "targetFile": "/assets/images/who-we-serve__product-grid__card-image-3.jpg",
+      "sourceFile": "website-images/who-we-serve__product-grid__card-image-3.jpg",
+      "sha256": "186c262e3bdafd59ea7d2b2fbb4412635c8153c863c27c556e8b00a841ed05fc"
+    },
+    {
+      "slot": "who-we-serve__product-grid__card-image",
+      "targetFile": "/assets/images/who-we-serve__product-grid__card-image.jpg",
+      "sourceFile": "website-images/who-we-serve__product-grid__card-image.jpg",
+      "sha256": "06b6586b450f26af50d9f6b323f89df07ed6b2c32a8f712d2d338e6fb5dc5cd1"
+    }
+  ]
+}

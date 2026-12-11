@@ -1,0 +1,183 @@
+{
+  "id": "988772af-8020-426c-8a80-0ba884e92b65",
+  "title": "Estate Planning Coordination",
+  "slug": "estate-planning-coordination",
+  "primaryKeyword": "estate planning coordination",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Schedule Estate Planning Coordination?",
+      "buttonLink": "/contact?service=Estate%20Planning%20Coordination",
+      "buttonText": "Request a Quote",
+      "description": "Request a tailored estimate from Meridian Private Wealth or reach out directly with your questions."
+    },
+    "faqs": [
+      {
+        "answer": "Our estate planning coordination service covers initial inspection, clear scope confirmation, precision execution, and a final walkthrough so you know exactly what to expect before work begins.",
+        "question": "What is included in estate planning coordination from Meridian Private Wealth?"
+      },
+      {
+        "answer": "Use the Request Quote button on this page or reach out via our contact form or call +1 (617) 555-0182 to share your details and preferred timing.",
+        "question": "How do I request a quote or schedule estate planning coordination?"
+      },
+      {
+        "answer": "Meridian Private Wealth provides estate planning coordination across Boston, Massachusetts, United States, Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, Winchester, Massachusetts. Contact our team to confirm appointment availability in your area.",
+        "question": "Which areas does Meridian Private Wealth serve for estate planning coordination?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Estate%20Planning%20Coordination",
+      "ctaText": "Request Estate Planning Coordination Quote",
+      "headline": "Estate Planning Coordination",
+      "subheadline": "Dedicated estate planning coordination across Boston, Massachusetts, United States, Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, Winchester, Massachusetts from Meridian Private Wealth. Request a clear estimate or speak directly with our team."
+    },
+    "phone": "+1 (617) 555-0182",
+    "slots": {},
+    "excerpt": "Meridian Private Wealth delivers specialized estate planning coordination across Boston, Massachusetts, United States, Cambridge, Brookline, Newton, Wellesley, ",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Scope Review",
+          "stepNumber": 1,
+          "description": "Share your goals for estate planning coordination by phone or quote form so Meridian Private Wealth can recommend the exact right scope and timeline."
+        },
+        {
+          "title": "Precision Execution",
+          "stepNumber": 2,
+          "description": "Our specialists complete every stage of estate planning coordination using proven methods, clean preparation, and verified quality checks."
+        },
+        {
+          "title": "Final Walkthrough & Follow-Through",
+          "stepNumber": 3,
+          "description": "Review the finished results together with care recommendations and direct ongoing support from Meridian Private Wealth."
+        }
+      ],
+      "headline": "How Our Estate Planning Coordination Process Works"
+    },
+    "features": [
+      {
+        "title": "Estate Planning Coordination Scope & Craft",
+        "description": "Tailored estate planning coordination delivered by Meridian Private Wealth across Boston, Massachusetts, United States, Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, Winchester, Massachusetts."
+      },
+      {
+        "title": "Clear Standards & Expectations",
+        "description": "Transparent scope review, careful preparation, and verified quality checks on every estate planning coordination engagement."
+      },
+      {
+        "title": "Direct Scheduling & Support",
+        "description": "Call or reach out to confirm availability, timing, and answers specific to estate planning coordination."
+      }
+    ],
+    "overview": [
+      "Meridian Private Wealth delivers specialized estate planning coordination across Boston, Massachusetts, United States, Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, Winchester, Massachusetts. Every engagement starts with a thorough evaluation so the scope, materials, and timeline match your exact goals.",
+      "Our team focuses on measurable quality, clean preparation, and lasting results tailored to wealth management, financial advisory & investment planning — meridian private wealth is a boutique financial advisory firm providing personalized wealth management and comprehensive financial planning solutions. we help individuals, families, business owners, and professionals navigate complex financial decisions through long-term investment strategies, retirement planning, estate planning coordination, and tax-efficient wealth management. our approach emphasizes transparency, disciplined decision-making, personalized service, and building lasting client relationships aligned with individual financial goals., giving you a straightforward path from initial request to final walkthrough."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "eyebrow": "Advisory Service Context",
+        "heading": "Estate planning coordination options and details",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Meridian Private Wealth delivers specialized estate planning coordination across Boston, Massachusetts, United States, Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, Winchester, Massachusetts. Every engagement starts with a thorough evaluation so the scope, materials, and timeline match your exact goals.",
+          "Our team focuses on measurable quality, clean preparation, and lasting results tailored to wealth management, financial advisory & investment planning — meridian private wealth is a boutique financial advisory firm providing personalized wealth management and comprehensive financial planning solutions. we help individuals, families, business owners, and professionals navigate complex financial decisions through long-term investment strategies, retirement planning, estate planning coordination, and tax-efficient wealth management. our approach emphasizes transparency, disciplined decision-making, personalized service, and building lasting client relationships aligned with individual financial goals., giving you a straightforward path from initial request to final walkthrough."
+        ]
+      },
+      {
+        "id": "key-dimensions",
+        "bullets": [
+          "Estate Planning Coordination Baseline: Structured discovery and verification anchored to Meridian Private Wealth standards.",
+          "Execution Discipline: Clear milestones and transparent review gates from kickoff through handoff.",
+          "Measurable Impact: Concrete metrics and ongoing visibility after launch."
+        ],
+        "eyebrow": "Key Scope",
+        "heading": "Estate Planning Coordination Breakdown & Deliverables",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Every estate planning coordination engagement with Meridian Private Wealth aligns technical execution, measurable controls, and clear documentation around your goals."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boston, Massachusetts, United States",
+      "Cambridge",
+      "Brookline",
+      "Newton",
+      "Wellesley",
+      "Lexington",
+      "Concord",
+      "Winchester",
+      "Massachusetts"
+    ],
+    "featuredImageUrl": "/assets/cpt/4f4149e74c01c33b.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "/assets/cpt/4f4149e74c01c33b.webp",
+  "seoMetadata": {
+    "h1": "Estate Planning Coordination",
+    "firstH2": "Estate planning coordination options and details",
+    "schemas": [
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app/advisory-services/estate-planning-coordination",
+        "name": "Estate Planning Coordination",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Meridian Private Wealth",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (617) 555-0182"
+        },
+        "description": "Estate planning coordination: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+        "serviceType": "estate planning coordination"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is included in estate planning coordination from Meridian Private Wealth?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our estate planning coordination service covers initial inspection, clear scope confirmation, precision execution, and a final walkthrough so you know exactly what to expect before work begins.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I request a quote or schedule estate planning coordination?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use the Request Quote button on this page or reach out via our contact form or call +1 (617) 555-0182 to share your details and preferred timing.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which areas does Meridian Private Wealth serve for estate planning coordination?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Meridian Private Wealth provides estate planning coordination across Boston, Massachusetts, United States, Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, Winchester, Massachusetts. Contact our team to confirm appointment availability in your area.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app",
+        "name": "Meridian Private Wealth",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (617) 555-0182",
+        "description": "Estate planning coordination: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today."
+      }
+    ],
+    "metaTitle": "Estate planning coordination | Meridian Private Wealth",
+    "keywordDensity": 10.81,
+    "primaryKeyword": "estate planning coordination",
+    "metaDescription": "Estate planning coordination: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:35:15.883Z"
+}

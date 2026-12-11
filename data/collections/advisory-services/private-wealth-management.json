@@ -1,0 +1,305 @@
+{
+  "id": "a4ef6ee2-c982-4abf-a71d-468f02cbe486",
+  "title": "Private Wealth Management",
+  "slug": "private-wealth-management",
+  "primaryKeyword": "private wealth management",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Schedule a Private Consultation",
+      "buttonLink": "/contact?service=Private%20Wealth%20Management",
+      "buttonText": "Schedule a Private Consultation",
+      "description": "Start with a confidential, no-obligation conversation about your goals. We will review your current position and show you exactly how a disciplined wealth plan would work for you."
+    },
+    "faqs": [
+      {
+        "answer": "Private wealth management integrates investment strategy with tax efficiency, retirement income design, and estate coordination into one governed plan. Standard planning often addresses a single topic in isolation, while a wealth management relationship manages the interactions among all of them.",
+        "question": "What is the difference between private wealth management and standard financial planning?"
+      },
+      {
+        "answer": "Yes. Meridian Private Wealth serves as a fiduciary advisor, and our fee schedule is provided in writing before any engagement begins. We do not earn commissions on product sales, so recommendations are driven by your plan rather than compensation incentives.",
+        "question": "Are you a fiduciary, and how are your fees structured?"
+      },
+      {
+        "answer": "We serve clients throughout Greater Boston, including Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, and Winchester, as well as clients elsewhere in Massachusetts and across the United States through secure virtual meetings.",
+        "question": "Do you work with clients outside of Boston?"
+      },
+      {
+        "answer": "We tailor engagements to the complexity of your situation rather than a single asset threshold. Business owners, executives with equity compensation, and multi-generational families are typical clients. An initial consultation will clarify whether our model fits your needs.",
+        "question": "What is the minimum level of assets required to work with Meridian?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Private%20Wealth%20Management",
+      "ctaText": "Schedule a Private Consultation",
+      "headline": "Private Wealth Management",
+      "subheadline": "Boutique advisory built around your balance sheet, your family, and your long-term goals. Meridian Private Wealth delivers disciplined investment strategy and transparent planning for clients across Greater Boston."
+    },
+    "phone": "+1 (617) 555-0182",
+    "slots": {
+      "ctaEyebrow": "Begin the Conversation",
+      "faqEyebrow": "Common Questions",
+      "heroKicker": "Fiduciary. Transparent. Planning-Led.",
+      "heroEyebrow": "Boutique Advisory for Greater Boston",
+      "processEyebrow": "Your Path Forward",
+      "sectionOneEyebrow": "The Starting Point",
+      "sectionTwoEyebrow": "How We Build It",
+      "sectionFourEyebrow": "Choosing Well",
+      "sectionThreeEyebrow": "What You Receive"
+    },
+    "excerpt": "Boutique advisory built around your balance sheet, your family, and your long-term goals. Meridian Private Wealth delivers disciplined investment strategy and t",
+    "process": {
+      "steps": [
+        {
+          "title": "Private Discovery Consultation",
+          "stepNumber": 1,
+          "description": "A confidential conversation covering your assets, obligations, family priorities, and timeline. No recommendations are made until we fully understand your situation."
+        },
+        {
+          "title": "Plan Design and Presentation",
+          "stepNumber": 2,
+          "description": "We deliver a written financial plan, investment policy statement, and tax-efficiency summary, walking through every recommendation and its trade-offs in plain language."
+        },
+        {
+          "title": "Implementation and Ongoing Stewardship",
+          "stepNumber": 3,
+          "description": "Accounts are transitioned carefully, portfolios are managed to plan, and quarterly reporting plus annual reviews keep the strategy aligned as your life evolves."
+        }
+      ],
+      "headline": "How a Meridian Engagement Unfolds"
+    },
+    "features": [
+      {
+        "title": "Personalized Investment Strategy",
+        "description": "Portfolios built around your goals, risk tolerance, and tax situation, governed by a written investment policy statement rather than market noise."
+      },
+      {
+        "title": "Tax-Efficient Wealth Stewardship",
+        "description": "Asset location, loss harvesting, and distribution sequencing designed to keep more of your returns after taxes, reviewed annually in writing."
+      },
+      {
+        "title": "Estate and Legacy Coordination",
+        "description": "We work alongside your estate attorney to align trusts, beneficiaries, and gifting strategies with your long-term family intentions."
+      }
+    ],
+    "overview": [
+      "Private wealth management is more than portfolio selection. It is the coordinated discipline of aligning investments, retirement income, estate considerations, and tax exposure around a single, clearly defined financial objective. At Meridian Private Wealth, every engagement begins with a full accounting of what you own, what you owe, and what you intend your wealth to accomplish.",
+      "Our boutique structure means decisions are made close to the client, not in a distant committee. Clients in Boston, Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, and Winchester work directly with senior advisors who explain the reasoning behind every recommendation, document the trade-offs, and revisit the plan as markets, tax law, and family circumstances evolve.",
+      "The measurable outcome of disciplined private wealth management is confidence: a portfolio sized to your risk tolerance, a retirement income plan stress-tested against inflation and sequence risk, and an estate and tax strategy that preserves more of what you build. Explore our broader <a href=\"/wealth-management\">wealth management services</a> or <a href=\"/contact\">schedule a private consultation</a> to begin."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Full financial picture reviewed at onboarding",
+            "value": "360°"
+          },
+          {
+            "label": "Documented plan review cadence",
+            "value": "Annual"
+          }
+        ],
+        "bullets": [
+          "Consolidated inventory of accounts, entities, and liabilities",
+          "Written investment policy statement tied to specific goals",
+          "Annual review of estate documents and beneficiary designations",
+          "Fee and tax-drag audit across all held-away assets"
+        ],
+        "eyebrow": "The Starting Point",
+        "heading": "Why Private Wealth Management Demands a Coordinated Approach",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "High-net-worth households rarely face a single financial problem. Concentrated equity from a business sale, overlapping retirement accounts, equity compensation, a vacation property, and multi-generational gifting intentions all interact. When each decision is made in isolation, clients routinely pay avoidable taxes, carry unintended portfolio overlap, and discover late that their estate documents no longer match their intentions.",
+          "Meridian Private Wealth begins every relationship with a consolidated financial inventory and a written statement of goals. That baseline reveals where wealth is leaking through unnecessary fees, tax drag, or misaligned risk, and it becomes the reference point against which every future recommendation is measured and justified."
+        ]
+      },
+      {
+        "id": "architecture",
+        "stats": [
+          {
+            "label": "Liquidity, growth, and legacy architecture",
+            "value": "3 Layers"
+          },
+          {
+            "label": "Every trade screened for tax consequence",
+            "value": "Tax-Aware"
+          }
+        ],
+        "bullets": [
+          "Asset location strategy to reduce annual tax drag",
+          "Systematic tax-loss harvesting within taxable accounts",
+          "Retirement distribution sequencing across account types",
+          "Trust and estate coordination with your existing attorneys"
+        ],
+        "eyebrow": "How We Build It",
+        "heading": "The Architecture of a Meridian Wealth Plan",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Each plan is constructed in layers. The foundation is liquidity and cash-flow mapping, ensuring near-term obligations are funded without forced selling. The middle layer is the long-term investment strategy, diversified across asset classes and structured for tax efficiency through asset location, tax-loss harvesting, and deliberate placement of income-producing assets in tax-advantaged accounts.",
+          "The top layer addresses transfer and legacy: retirement distribution sequencing, charitable structures such as donor-advised funds, trust coordination with your estate attorney, and education or gifting vehicles for the next generation. Clients who want a deeper look at portfolio construction can review our dedicated <a href=\"/advisory-services/investment-management\">investment management services</a>."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Performance and plan-progress reporting",
+            "value": "Quarterly"
+          },
+          {
+            "label": "Recommendations documented in writing",
+            "value": "100%"
+          }
+        ],
+        "bullets": [
+          "Personalized written financial plan and policy statement",
+          "Stress-tested retirement income projections",
+          "Quarterly performance reporting against plan targets",
+          "Documented annual tax-efficiency review"
+        ],
+        "eyebrow": "What You Receive",
+        "heading": "Deliverables and Measurable Outcomes of Your Engagement",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Engagements produce tangible artifacts, not vague assurances. Clients receive a personalized financial plan document, an investment policy statement, a retirement income projection stress-tested against inflation and market sequence risk, and a tax-efficiency summary identifying specific savings opportunities identified during the review.",
+          "Progress is quantified. Quarterly reporting tracks portfolio performance against both market benchmarks and your personal plan targets, while annual reviews document what changed, what was decided, and why. This disciplined paper trail gives families in Boston, Wellesley, and Concord a clear, auditable record of every financial decision made together."
+        ]
+      },
+      {
+        "id": "criteria",
+        "table": {
+          "rows": [
+            [
+              "Fiduciary duty",
+              "Is advice held to a fiduciary standard?",
+              "Yes, documented in the engagement letter"
+            ],
+            [
+              "Fee structure",
+              "Are all fees disclosed upfront?",
+              "Flat, written schedule before onboarding"
+            ],
+            [
+              "Planning scope",
+              "Does advice cover tax and estate?",
+              "Integrated planning across all domains"
+            ],
+            [
+              "Advisor access",
+              "Who answers when you call?",
+              "Your named senior advisory team"
+            ]
+          ],
+          "headers": [
+            "Evaluation Factor",
+            "What to Ask",
+            "Meridian Standard"
+          ]
+        },
+        "bullets": [
+          "Fiduciary standard with fees disclosed in writing",
+          "Senior advisor access, not call-center handoffs",
+          "Planning-led rather than product-led recommendations",
+          "No proprietary product quotas or commission incentives"
+        ],
+        "eyebrow": "Choosing Well",
+        "heading": "Decision Criteria: Is This Advisory Model Right for You",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Private wealth management at a boutique firm suits clients who want direct access to the people managing their money. If you value transparent fee structures, evidence-based investing, and advice that spans investments, taxes, retirement, and estate coordination under one roof, the model fits. It is less suitable for those seeking frequent trading or short-term market speculation.",
+          "Compare firms on fiduciary status, fee transparency, planning depth, and advisor tenure rather than headline returns. Meridian Private Wealth encourages prospective clients to ask hard questions during an initial consultation, and we provide our fee schedule and service scope in writing before any engagement begins."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boston, Massachusetts, United States",
+      "Cambridge",
+      "Brookline",
+      "Newton",
+      "Wellesley",
+      "Lexington",
+      "Concord",
+      "Winchester",
+      "Massachusetts"
+    ],
+    "featuredImageUrl": "/assets/cpt/06245feec9d30820.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "/assets/cpt/06245feec9d30820.webp",
+  "seoMetadata": {
+    "h1": "Private Wealth Management",
+    "firstH2": "Explore Private Wealth Management",
+    "schemas": [
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app/advisory-services/private-wealth-management",
+        "name": "Private Wealth Management",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Meridian Private Wealth",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (617) 555-0182"
+        },
+        "description": "Discover private wealth management with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Call us now.",
+        "serviceType": "private wealth management"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is the difference between private wealth management and standard financial planning?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Private wealth management integrates investment strategy with tax efficiency, retirement income design, and estate coordination into one governed plan. Standard planning often addresses a single topic in isolation, while a wealth management relationship manages the interactions among all of them.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are you a fiduciary, and how are your fees structured?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Meridian Private Wealth serves as a fiduciary advisor, and our fee schedule is provided in writing before any engagement begins. We do not earn commissions on product sales, so recommendations are driven by your plan rather than compensation incentives.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you work with clients outside of Boston?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We serve clients throughout Greater Boston, including Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, and Winchester, as well as clients elsewhere in Massachusetts and across the United States through secure virtual meetings.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What is the minimum level of assets required to work with Meridian?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We tailor engagements to the complexity of your situation rather than a single asset threshold. Business owners, executives with equity compensation, and multi-generational families are typical clients. An initial consultation will clarify whether our model fits your needs.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app",
+        "name": "Meridian Private Wealth",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (617) 555-0182",
+        "description": "Discover private wealth management with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Call us now."
+      }
+    ],
+    "metaTitle": "Private Wealth Management: Meridian Private Wealth |...",
+    "keywordDensity": 1.63,
+    "primaryKeyword": "private wealth management",
+    "metaDescription": "Discover private wealth management with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:34:59.183Z"
+}

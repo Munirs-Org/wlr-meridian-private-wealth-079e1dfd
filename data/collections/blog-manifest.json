@@ -1,0 +1,128 @@
+{
+  "postTypeSlug": "blog",
+  "routePrefix": "/blog",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-11T04:37:33.587Z",
+  "posts": [
+    {
+      "id": "ac3a7f0d-dbf3-4bed-a436-bde1d28e1f9a",
+      "title": "How to Choose Private Wealth Services",
+      "slug": "how-to-choose-private-wealth-services",
+      "url": "/blog/how-to-choose-private-wealth-services",
+      "categorySlug": "private-wealth",
+      "categoryName": "Private Wealth",
+      "tags": [],
+      "excerpt": "This guide explains how to choose private wealth services by comparing fees, credentials, fiduciary duties, and advisory fit step by step.",
+      "featuredImageUrl": "/assets/cpt/c98e33fdb782cce7.webp",
+      "updatedAt": "2026-12-11T04:36:05.073Z"
+    },
+    {
+      "id": "213c6bcb-1377-48b0-87ea-97aa88dbe538",
+      "title": "Private Wealth Cost Breakdown",
+      "slug": "private-wealth-cost-breakdown",
+      "url": "/blog/private-wealth-cost-breakdown",
+      "categorySlug": "private-wealth",
+      "categoryName": "Private Wealth",
+      "tags": [],
+      "excerpt": "A clear private wealth cost breakdown covering advisory fees, planning charges, custody costs, and how pricing structures shape long-term outcomes.",
+      "featuredImageUrl": "/assets/cpt/b1b1597492e5f062.webp",
+      "updatedAt": "2026-12-11T04:36:02.616Z"
+    },
+    {
+      "id": "6520b933-1fe5-4d9b-8886-29d6170f4278",
+      "title": "Private Wealth vs Investment Management",
+      "slug": "private-wealth-vs-investment-management",
+      "url": "/blog/private-wealth-vs-investment-management",
+      "categorySlug": "private-wealth",
+      "categoryName": "Private Wealth",
+      "tags": [],
+      "excerpt": "This comparison explains how private wealth management differs from conventional investment management across scope, service depth, and long-term planning.",
+      "featuredImageUrl": "/assets/cpt/8e4e8ff7fd9dd368.webp",
+      "updatedAt": "2026-12-11T04:36:02.616Z"
+    },
+    {
+      "id": "229f3219-2a86-414a-9637-4795469fd03b",
+      "title": "How to Prepare for Private Wealth?",
+      "slug": "how-to-prepare-for-private-wealth",
+      "url": "/blog/how-to-prepare-for-private-wealth",
+      "categorySlug": "private-wealth",
+      "categoryName": "Private Wealth",
+      "tags": [],
+      "excerpt": "This article explains how to prepare for private wealth through organized documents, tax strategy, estate coordination, and disciplined long-term planning.",
+      "featuredImageUrl": "/assets/cpt/9c5ebadacbe8aece.webp",
+      "updatedAt": "2026-12-11T04:36:02.616Z"
+    },
+    {
+      "id": "a3225aa4-c4fe-45ba-aa60-453b38d06b36",
+      "title": "5 Signs You Need Retirement Planning",
+      "slug": "5-signs-you-need-retirement-planning",
+      "url": "/blog/5-signs-you-need-retirement-planning",
+      "categorySlug": "retirement-planning",
+      "categoryName": "Retirement Planning",
+      "tags": [],
+      "excerpt": "These five warning signs show when retirement planning stops being optional and becomes the foundation of your long-term financial security.",
+      "featuredImageUrl": "/assets/cpt/cd8cdb970f854929.webp",
+      "updatedAt": "2026-12-11T04:36:15.212Z"
+    },
+    {
+      "id": "27816089-2daa-4972-92db-67bd0511ead6",
+      "title": "How Long Does Private Wealth Take?",
+      "slug": "how-long-does-private-wealth-take",
+      "url": "/blog/how-long-does-private-wealth-take",
+      "categorySlug": "financial-planning",
+      "categoryName": "Financial Planning",
+      "tags": [],
+      "excerpt": "Building private wealth takes years of disciplined planning, though early milestones often appear within the first twelve to eighteen months.",
+      "featuredImageUrl": "/assets/cpt/214cd71df85682d5.webp",
+      "updatedAt": "2026-12-11T04:36:16.310Z"
+    },
+    {
+      "id": "ac2a2c67-a623-4f8e-8d08-71c60995e2ba",
+      "title": "7 Maintenance Mistakes in Wealth Management",
+      "slug": "7-maintenance-mistakes-in-wealth-management",
+      "url": "/blog/7-maintenance-mistakes-in-wealth-management",
+      "categorySlug": "investment-management",
+      "categoryName": "Investment Management",
+      "tags": [],
+      "excerpt": "Wealth management plans drift without regular maintenance, and these seven common mistakes quietly erode returns, tax efficiency, and long-term financial.",
+      "featuredImageUrl": "/assets/cpt/8f12c074c9acc809.webp",
+      "updatedAt": "2026-12-11T04:36:24.873Z"
+    },
+    {
+      "id": "672a626e-3207-4b80-807c-3d90fdd74e48",
+      "title": "What Affects Wealth Management Pricing?",
+      "slug": "what-affects-wealth-management-pricing",
+      "url": "/blog/what-affects-wealth-management-pricing",
+      "categorySlug": "investment-management",
+      "categoryName": "Investment Management",
+      "tags": [],
+      "excerpt": "Wealth management pricing depends on fee structure, portfolio complexity, advisor credentials, and the depth of planning services a client actually needs.",
+      "featuredImageUrl": "/assets/cpt/c083fb613e25ff45.webp",
+      "updatedAt": "2026-12-11T04:36:17.281Z"
+    },
+    {
+      "id": "bb7c8128-694f-4477-808c-0db0e5e5ef79",
+      "title": "How to Maintain Retirement Planning Results?",
+      "slug": "how-to-maintain-retirement-planning-results",
+      "url": "/blog/how-to-maintain-retirement-planning-results",
+      "categorySlug": "retirement-planning",
+      "categoryName": "Retirement Planning",
+      "tags": [],
+      "excerpt": "Maintaining retirement planning results requires disciplined reviews, tax-aware withdrawal strategies, and periodic rebalancing guided by an experienced.",
+      "featuredImageUrl": "/assets/cpt/032db2c1d9245144.webp",
+      "updatedAt": "2026-12-11T04:36:36.853Z"
+    },
+    {
+      "id": "6e4f1753-d9ac-42ac-8aea-61dfcd65718d",
+      "title": "Wealth Management Planning in Boston",
+      "slug": "wealth-management-planning-in-boston",
+      "url": "/blog/wealth-management-planning-in-boston",
+      "categorySlug": "investment-management",
+      "categoryName": "Investment Management",
+      "tags": [],
+      "excerpt": "Wealth management planning in Boston requires strategies shaped around local taxes, concentrated equity compensation and long-horizon investment discipline.",
+      "featuredImageUrl": "/assets/cpt/2b2f094c0bd17195.webp",
+      "updatedAt": "2026-12-11T04:36:30.169Z"
+    }
+  ]
+}

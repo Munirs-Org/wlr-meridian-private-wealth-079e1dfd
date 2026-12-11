@@ -1,0 +1,297 @@
+{
+  "id": "7f6e3ce7-550d-467c-8748-e25d3d8dae6b",
+  "title": "Private Wealth Management in Lexington",
+  "slug": "private-wealth-management-lexington",
+  "primaryKeyword": "private wealth management in lexington",
+  "categoryId": "e158253f-e503-48b3-b131-98fae447a90a",
+  "categoryName": "Private Wealth Management",
+  "categorySlug": "private-wealth-management",
+  "tags": [
+    "lexington",
+    "private-wealth-management"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Schedule a Private Consultation",
+      "buttonLink": "/contact?service=Private%20Wealth%20Management%20in%20Lexington",
+      "buttonText": "Schedule a Private Consultation",
+      "description": "Speak with a Lexington-focused advisor at Meridian Private Wealth and get a clear, personalized roadmap for your wealth. No pressure, no obligation."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. While this page focuses on private wealth management in Lexington, we serve clients across the greater Boston area and work with remote clients through secure virtual meetings.",
+        "question": "Do you work with clients outside of Lexington?"
+      },
+      {
+        "answer": "We work with a range of clients, from professionals building wealth to families with complex multi-generational needs. Contact us to discuss whether our services fit your situation.",
+        "question": "What is your minimum relationship size?"
+      },
+      {
+        "answer": "Yes. Meridian Private Wealth serves as a fiduciary advisor, meaning we are obligated to act in your best interest, and we are compensated only through transparent client fees, never commissions.",
+        "question": "Are you fiduciaries?"
+      },
+      {
+        "answer": "Schedule a private consultation. We will review your goals and current plan, answer your questions, and outline exactly how we would approach your wealth strategy before you commit to anything.",
+        "question": "How do I get started?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Private%20Wealth%20Management%20in%20Lexington",
+      "ctaText": "Schedule a Private Consultation",
+      "headline": "Private Wealth Management in Lexington",
+      "subheadline": "Boutique advisory guidance for Lexington families, professionals, and business owners. Disciplined strategy, transparent advice, and plans built around your goals."
+    },
+    "phone": "+1 (617) 555-0182",
+    "slots": {
+      "internal_link_home": "Explore Meridian Private Wealth",
+      "internal_link_contact": "Contact Our Team",
+      "internal_link_lexington_area": "Serving Lexington and Nearby Communities",
+      "internal_link_investment_management": "Investment Management Services"
+    },
+    "excerpt": "Boutique advisory guidance for Lexington families, professionals, and business owners. Disciplined strategy, transparent advice, and plans built around your goa",
+    "process": {
+      "steps": [
+        {
+          "title": "Private Consultation",
+          "stepNumber": 1,
+          "description": "Meet with a senior advisor to discuss your goals, concerns, and current financial picture in a no-obligation conversation."
+        },
+        {
+          "title": "Custom Plan Design",
+          "stepNumber": 2,
+          "description": "We build your integrated investment, retirement, tax, and estate strategy and present it in clear, plain language."
+        },
+        {
+          "title": "Ongoing Stewardship",
+          "stepNumber": 3,
+          "description": "We implement, monitor, and rebalance your plan, with quarterly reviews and proactive guidance as life changes."
+        }
+      ],
+      "headline": "Your Path to Confident Wealth Management"
+    },
+    "features": [
+      {
+        "title": "Personalized Investment Strategy",
+        "description": "Portfolios designed around your goals, risk tolerance, and tax situation, managed with disciplined rebalancing and institutional research."
+      },
+      {
+        "title": "Comprehensive Financial Planning",
+        "description": "Retirement, estate, tax, and cash-flow planning integrated into one roadmap that evolves with your life and family."
+      },
+      {
+        "title": "Boutique, Fiduciary Service",
+        "description": "Direct access to senior advisors, transparent fees, and advice free from commissions or product sales pressure."
+      }
+    ],
+    "overview": [
+      "Private wealth management in Lexington requires more than generic portfolios. Meridian Private Wealth builds personalized strategies that integrate investments, retirement planning, estate coordination, and tax efficiency into one coherent plan. Every recommendation is grounded in your goals, time horizon, and risk tolerance, so decisions stay disciplined through changing markets.",
+      "As a boutique advisory firm, we deliberately keep our client roster small. That means direct access to your advisor, transparent fee structures, and strategies reviewed as your life evolves. Lexington clients gain a long-term partner accountable for measurable progress toward financial independence, business exit readiness, and multigenerational wealth transfer."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Integrated plan for every client",
+            "value": "1"
+          },
+          {
+            "label": "Fiduciary standard of care",
+            "value": "100%"
+          }
+        ],
+        "bullets": [
+          "Fiduciary, fee-transparent advisory relationship",
+          "Coordinated investment, tax, and estate strategy",
+          "Direct advisor access, no call centers",
+          "Plans reviewed at least annually and at major life events"
+        ],
+        "eyebrow": "Why It Matters",
+        "heading": "Private Wealth Management in Lexington Built Around Your Goals",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Many Lexington households juggle fragmented advice: one professional for investments, another for taxes, a third for estate documents. The result is conflicting guidance, missed tax opportunities, and portfolios that drift from real objectives. Meridian Private Wealth consolidates strategy under one fiduciary-led plan.",
+          "We begin by mapping your complete financial picture, including equity compensation, business interests, real estate, and retirement accounts. From there we design a coordinated roadmap that aligns every dollar with a purpose, then monitor and rebalance it with discipline rather than reacting to headlines."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Investment Management",
+              "Custom portfolios, rebalancing, risk management"
+            ],
+            [
+              "Retirement Planning",
+              "Income sequencing, Social Security, withdrawal strategy"
+            ],
+            [
+              "Estate Coordination",
+              "Trust funding, gifting, beneficiary alignment"
+            ],
+            [
+              "Tax-Efficient Strategy",
+              "Asset location, harvesting, charitable planning"
+            ]
+          ],
+          "headers": [
+            "Service Area",
+            "What It Covers"
+          ]
+        },
+        "bullets": [
+          "Written investment policy statement for every client",
+          "Tax-aware asset location and loss harvesting",
+          "Coordination with your CPA and estate attorney",
+          "Business succession and exit planning support"
+        ],
+        "eyebrow": "How We Deliver",
+        "heading": "A Disciplined Framework for Long-Term Wealth",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Our investment process starts with a written investment policy statement defining target allocations, risk limits, and rebalancing rules. Portfolios draw on institutional-grade research, low-cost vehicles, and tax-aware asset location so more of your return compounds for you rather than the IRS.",
+          "Beyond the portfolio, we coordinate with your CPA and estate attorney to align gifting strategies, trust funding, retirement contribution sequencing, and charitable giving. Lexington business owners receive additional guidance on succession planning, exit readiness, and cash-flow management between business and personal balance sheets."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Review cadence with your advisor",
+            "value": "Quarterly"
+          },
+          {
+            "label": "Secure client portal access",
+            "value": "24/7"
+          }
+        ],
+        "bullets": [
+          "Quarterly performance and planning reviews",
+          "Retirement readiness and cash-flow projections",
+          "Documented tax-savings opportunities each year"
+        ],
+        "eyebrow": "What You Gain",
+        "heading": "Measurable Progress You Can Track",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Wealth management should produce visible results, not vague reassurance. Each Meridian client receives a personalized dashboard tracking net worth trajectory, portfolio performance against goals, retirement readiness scores, and tax savings captured through proactive planning.",
+          "Quarterly reviews translate data into decisions: whether to adjust savings rates, accelerate mortgage payoff, exercise equity options, or revisit insurance coverage. This cadence keeps Lexington clients confident and accountable to their own long-term plan."
+        ]
+      },
+      {
+        "id": "criteria",
+        "bullets": [
+          "Confirm fiduciary status in writing",
+          "Request a sample financial plan before committing",
+          "Understand all fees and potential conflicts",
+          "Meet the advisor who will manage your relationship"
+        ],
+        "eyebrow": "Choosing Wisely",
+        "heading": "What to Look for in a Lexington Wealth Advisor",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Choosing an advisor is a significant decision. Look for a fiduciary standard, transparent pricing, credentials such as CFP® or CFA, and a planning-first process rather than product sales. Ask how portfolios are built, how conflicts are managed, and who you will actually work with year to year.",
+          "Meridian Private Wealth answers all of these directly. Our boutique model means senior advisors handle every relationship personally, fees are disclosed in plain language, and our only compensation comes from clients, never commissions."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boston, Massachusetts, United States",
+      "Cambridge",
+      "Brookline",
+      "Newton",
+      "Wellesley",
+      "Lexington",
+      "Concord",
+      "Winchester",
+      "Massachusetts"
+    ],
+    "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in Lexington",
+        "href": "/service-areas/lexington",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "Lexington",
+      "href": "/service-areas/lexington"
+    }
+  },
+  "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+  "seoMetadata": {
+    "h1": "Private Wealth Management in Lexington",
+    "firstH2": "Explore Private Wealth Management In Lexington",
+    "schemas": [
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app/local-services/private-wealth-management-lexington",
+        "name": "Private Wealth Management in Lexington",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Meridian Private Wealth",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (617) 555-0182"
+        },
+        "description": "Discover private wealth management in lexington with Meridian Private Wealth. Delivering dependable quality and verified care in Boston. Call us now.",
+        "serviceType": "private wealth management in lexington"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you work with clients outside of Lexington?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. While this page focuses on private wealth management in Lexington, we serve clients across the greater Boston area and work with remote clients through secure virtual meetings.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What is your minimum relationship size?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We work with a range of clients, from professionals building wealth to families with complex multi-generational needs. Contact us to discuss whether our services fit your situation.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are you fiduciaries?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Meridian Private Wealth serves as a fiduciary advisor, meaning we are obligated to act in your best interest, and we are compensated only through transparent client fees, never commissions.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I get started?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Schedule a private consultation. We will review your goals and current plan, answer your questions, and outline exactly how we would approach your wealth strategy before you commit to anything.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app",
+        "name": "Meridian Private Wealth",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (617) 555-0182",
+        "description": "Discover private wealth management in lexington with Meridian Private Wealth. Delivering dependable quality and verified care in Boston. Call us now."
+      }
+    ],
+    "metaTitle": "Private Wealth Management In Lexington by Meridian |...",
+    "keywordDensity": 2.03,
+    "primaryKeyword": "private wealth management in lexington",
+    "metaDescription": "Discover private wealth management in lexington with Meridian Private Wealth. Delivering dependable quality and verified care in Boston. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:35:09.344Z"
+}

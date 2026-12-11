@@ -1,0 +1,293 @@
+{
+  "id": "88456b73-461c-4246-b452-1a4689b07ec4",
+  "title": "Portfolio Management",
+  "slug": "portfolio-management",
+  "primaryKeyword": "portfolio management",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Schedule a Private Consultation",
+      "buttonLink": "/contact?service=Portfolio%20Management",
+      "buttonText": "Schedule a Private Consultation",
+      "description": "Meet with a Meridian Private Wealth advisor to review your current portfolio, tax exposure, and long-term plan. No obligation, full transparency."
+    },
+    "faqs": [
+      {
+        "answer": "It includes a written investment policy statement, portfolio construction across core, satellite, and liquidity layers, tax-efficient asset location, ongoing rebalancing, tax-loss harvesting, and quarterly after-tax performance reporting.",
+        "question": "What does portfolio management include at Meridian Private Wealth?"
+      },
+      {
+        "answer": "Yes. Meridian Private Wealth operates as a fee-only fiduciary advisor, compensated solely by transparent advisory fees, never by commissions or product sales.",
+        "question": "Are you a fiduciary?"
+      },
+      {
+        "answer": "We serve clients throughout Greater Boston, including Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, and Winchester, with both in-person meetings and virtual consultations.",
+        "question": "Do you work with clients outside Boston?"
+      },
+      {
+        "answer": "Yes. We regularly design staged diversification plans for concentrated positions, using exchange funds, charitable strategies, and tax-lot planning to reduce risk without unnecessary tax cost.",
+        "question": "Can you manage a portfolio with concentrated stock positions?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Portfolio%20Management",
+      "ctaText": "Schedule a Private Consultation",
+      "headline": "Portfolio Management",
+      "subheadline": "Disciplined, tax-aware portfolio management built around your goals, not market noise. Meridian Private Wealth delivers institutional rigor with boutique attention across Greater Boston."
+    },
+    "phone": "+1 (617) 555-0182",
+    "slots": {
+      "internal_link_contact": "Contact Meridian Private Wealth",
+      "internal_link_wealth_management": "Explore our broader wealth management services",
+      "internal_link_education_planning": "See how portfolios fund education planning goals"
+    },
+    "excerpt": "Disciplined, tax-aware portfolio management built around your goals, not market noise. Meridian Private Wealth delivers institutional rigor with boutique attent",
+    "process": {
+      "steps": [
+        {
+          "title": "Discover & Audit",
+          "stepNumber": 1,
+          "description": "We review all accounts, holdings, tax lots, income needs, and goals, then document risk tolerance and target allocations in a written investment policy statement."
+        },
+        {
+          "title": "Construct & Implement",
+          "stepNumber": 2,
+          "description": "Portfolios are built in core, satellite, and liquidity layers with tax-aware asset location, then transitioned deliberately to manage embedded gains."
+        },
+        {
+          "title": "Monitor & Refine",
+          "stepNumber": 3,
+          "description": "Quarterly drift reviews, systematic rebalancing, tax-loss harvesting, and plan-referenced reporting keep the portfolio aligned as your life and markets change."
+        }
+      ],
+      "headline": "Our Portfolio Management Process"
+    },
+    "features": [
+      {
+        "title": "Written Investment Policy",
+        "description": "Every portfolio is governed by a documented IPS defining allocation, risk limits, and rebalancing rules, so decisions stay disciplined in any market."
+      },
+      {
+        "title": "Tax-Efficient Implementation",
+        "description": "Asset location, loss harvesting, and lot-level accounting are standard on every account, focused on after-tax wealth rather than gross returns."
+      },
+      {
+        "title": "Direct Advisor Access",
+        "description": "You work with the advisor who manages your portfolio, with quarterly reporting and responses within one business day."
+      }
+    ],
+    "overview": [
+      "Portfolio management is the disciplined process of constructing, monitoring, and adjusting a collection of investments so it consistently serves your financial objectives. For high-net-worth families and professionals in Boston, Cambridge, and surrounding communities, the challenge is rarely access to markets; it is coordinating asset allocation, tax exposure, and risk in one coherent strategy.",
+      "Meridian Private Wealth builds each portfolio from a documented investment policy statement, then manages it through market cycles with transparent reporting and low-cost, tax-efficient implementation. Clients receive clear performance attribution, proactive rebalancing, and direct access to the advisor who makes the decisions, not a call center."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Clients with documented IPS",
+            "value": "100%"
+          },
+          {
+            "label": "Rebalancing and drift reviews",
+            "value": "Quarterly"
+          }
+        ],
+        "bullets": [
+          "Written investment policy statement for every client",
+          "Full account and tax-lot audit before implementation",
+          "Coordination across retirement, taxable, and trust accounts",
+          "Quarterly drift and risk review"
+        ],
+        "eyebrow": "Context & Baseline",
+        "heading": "Why Portfolio Management Requires More Than Picking Funds",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Most self-directed portfolios drift: allocations set years ago quietly become riskier as equities appreciate, concentrated stock positions accumulate, and tax lots are ignored at withdrawal time. Without a governing framework, decisions become reactive, driven by headlines rather than strategy.",
+          "Our portfolio management process begins with a full audit of accounts, cost basis, concentrated positions, and income needs. We then codify target allocations, risk tolerance, and rebalancing rules in a written investment policy statement, giving every future decision an objective reference point."
+        ]
+      },
+      {
+        "id": "architecture",
+        "stats": [
+          {
+            "label": "Liquidity reserve for withdrawals",
+            "value": "3 Years"
+          },
+          {
+            "label": "Trade evaluation standard",
+            "value": "Tax-first"
+          }
+        ],
+        "table": {
+          "rows": [
+            [
+              "Core",
+              "Long-term growth and stability",
+              "Low-cost index and factor funds"
+            ],
+            [
+              "Satellite",
+              "Targeted opportunity",
+              "Active and thematic positions"
+            ],
+            [
+              "Liquidity",
+              "Withdrawals and rebalancing",
+              "Treasuries, money market, short bonds"
+            ]
+          ],
+          "headers": [
+            "Portfolio Layer",
+            "Purpose",
+            "Typical Vehicles"
+          ]
+        },
+        "bullets": [
+          "Core-satellite construction with three-year liquidity reserve",
+          "Asset location across taxable and tax-deferred accounts",
+          "Systematic tax-loss harvesting and lot optimization",
+          "Direct coordination with your CPA and estate attorney"
+        ],
+        "eyebrow": "How We Build",
+        "heading": "Our Portfolio Construction and Tax-Efficient Framework",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "We construct portfolios in layers: a core of diversified, low-cost index and factor exposures; a satellite allocation for opportunistic positions; and a liquidity reserve sized to three years of planned withdrawals. Asset location places tax-inefficient assets in retirement accounts while taxable accounts hold tax-efficient holdings.",
+          "Every trade is evaluated for tax impact first. We harvest losses systematically, use lot-level accounting to minimize gains, and coordinate with your CPA on Roth conversions, charitable gifting of appreciated securities, and estate funding. The result is a portfolio engineered for after-tax wealth, not just gross returns."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical advisor response time",
+            "value": "24 Hours"
+          },
+          {
+            "label": "Plain-English quarterly summary",
+            "value": "1 Page"
+          }
+        ],
+        "bullets": [
+          "Consolidated after-tax performance reporting",
+          "Documented rebalancing and tax-savings summaries",
+          "Plan-referenced benchmarks instead of market noise",
+          "Direct advisor access with no service tiers"
+        ],
+        "eyebrow": "What You Receive",
+        "heading": "Deliverables, Reporting, and Measurable Results",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Portfolio management at Meridian Private Wealth produces tangible deliverables: a consolidated performance report with after-tax return attribution, a rebalancing log, realized tax savings summary, and a forward spending and withdrawal plan. You always know what you own, why you own it, and what it cost you in taxes.",
+          "We benchmark results against your plan's required return, not arbitrary market indices. When markets fall, the measure of success is whether your withdrawal schedule and allocation held; when markets rise, whether gains were captured tax-efficiently. This plan-referenced reporting keeps decisions accountable."
+        ]
+      },
+      {
+        "id": "criteria",
+        "bullets": [
+          "Fee-only fiduciary structure",
+          "Independent, conflict-free security selection",
+          "Transparent, flat-fee schedule disclosed in writing",
+          "Local presence serving Boston's western suburbs"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "Choosing a Portfolio Management Partner in Greater Boston",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "When evaluating portfolio management, ask who is a fiduciary, how the advisor is compensated, and whether recommendations are tied to a written policy or to product sales. Fee-only, independent structure matters: it aligns advice with your balance sheet rather than a manufacturer's commission.",
+          "Families from Wellesley to Winchester choose Meridian Private Wealth for transparency in fees, disciplined decision-making through volatility, and personalized service from advisors who know the portfolio line by line. We invite you to compare our investment policy statement and reporting against any alternative."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boston, Massachusetts, United States",
+      "Cambridge",
+      "Brookline",
+      "Newton",
+      "Wellesley",
+      "Lexington",
+      "Concord",
+      "Winchester",
+      "Massachusetts"
+    ],
+    "featuredImageUrl": "/assets/cpt/ca8dcb91fcd120b4.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "/assets/cpt/ca8dcb91fcd120b4.webp",
+  "seoMetadata": {
+    "h1": "Portfolio Management",
+    "firstH2": "Explore Portfolio Management",
+    "schemas": [
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app/advisory-services/portfolio-management",
+        "name": "Portfolio Management",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Meridian Private Wealth",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (617) 555-0182"
+        },
+        "description": "Discover portfolio management with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Contact us now.",
+        "serviceType": "portfolio management"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What does portfolio management include at Meridian Private Wealth?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "It includes a written investment policy statement, portfolio construction across core, satellite, and liquidity layers, tax-efficient asset location, ongoing rebalancing, tax-loss harvesting, and quarterly after-tax performance reporting.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are you a fiduciary?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Meridian Private Wealth operates as a fee-only fiduciary advisor, compensated solely by transparent advisory fees, never by commissions or product sales.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you work with clients outside Boston?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We serve clients throughout Greater Boston, including Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, and Winchester, with both in-person meetings and virtual consultations.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you manage a portfolio with concentrated stock positions?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We regularly design staged diversification plans for concentrated positions, using exchange funds, charitable strategies, and tax-lot planning to reduce risk without unnecessary tax cost.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app",
+        "name": "Meridian Private Wealth",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (617) 555-0182",
+        "description": "Discover portfolio management with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Contact us now."
+      }
+    ],
+    "metaTitle": "Meridian Private Wealth: Portfolio Management (HQ) |...",
+    "keywordDensity": 2.13,
+    "primaryKeyword": "portfolio management",
+    "metaDescription": "Discover portfolio management with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Contact us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:35:33.740Z"
+}

@@ -1,0 +1,728 @@
+{
+  "postTypeSlug": "local-services",
+  "routePrefix": "/local-services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-11T04:37:33.584Z",
+  "posts": [
+    {
+      "id": "113df1b8-292e-431d-972f-fb404fed2132",
+      "title": "Private Wealth Management in Boston",
+      "slug": "private-wealth-management-boston",
+      "url": "/local-services/private-wealth-management-boston",
+      "categorySlug": "private-wealth-management",
+      "categoryName": "Private Wealth Management",
+      "tags": [
+        "boston",
+        "private-wealth-management"
+      ],
+      "excerpt": "Boutique advisory built around your goals, not product quotas.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:34:56.307Z"
+    },
+    {
+      "id": "7b5ca028-fc06-47ec-9563-ef99e98a2c33",
+      "title": "Private Wealth Management in Cambridge",
+      "slug": "private-wealth-management-cambridge",
+      "url": "/local-services/private-wealth-management-cambridge",
+      "categorySlug": "private-wealth-management",
+      "categoryName": "Private Wealth Management",
+      "tags": [
+        "cambridge",
+        "private-wealth-management"
+      ],
+      "excerpt": "Boutique advisory guidance for Cambridge families, professionals, and business owners.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:34:57.583Z"
+    },
+    {
+      "id": "8a13a633-a016-4e47-a0c7-4b4604c40151",
+      "title": "Private Wealth Management in Brookline",
+      "slug": "private-wealth-management-brookline",
+      "url": "/local-services/private-wealth-management-brookline",
+      "categorySlug": "private-wealth-management",
+      "categoryName": "Private Wealth Management",
+      "tags": [
+        "brookline",
+        "private-wealth-management"
+      ],
+      "excerpt": "Boutique advisory guidance built around your goals, your family, and your future.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:34:56.529Z"
+    },
+    {
+      "id": "a4c02d01-1bfa-404d-bed3-81b7aeb27752",
+      "title": "Private Wealth Management in Newton",
+      "slug": "private-wealth-management-newton",
+      "url": "/local-services/private-wealth-management-newton",
+      "categorySlug": "private-wealth-management",
+      "categoryName": "Private Wealth Management",
+      "tags": [
+        "newton",
+        "private-wealth-management"
+      ],
+      "excerpt": "Meridian Private Wealth delivers personalized wealth management for Newton families, executives, and business owners.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:35:03.893Z"
+    },
+    {
+      "id": "3d0bd575-58ff-4014-bfe3-54b68feb4059",
+      "title": "Private Wealth Management in Wellesley",
+      "slug": "private-wealth-management-wellesley",
+      "url": "/local-services/private-wealth-management-wellesley",
+      "categorySlug": "private-wealth-management",
+      "categoryName": "Private Wealth Management",
+      "tags": [
+        "wellesley",
+        "private-wealth-management"
+      ],
+      "excerpt": "Boutique wealth management built around your goals, not a product menu.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:35:05.035Z"
+    },
+    {
+      "id": "7f6e3ce7-550d-467c-8748-e25d3d8dae6b",
+      "title": "Private Wealth Management in Lexington",
+      "slug": "private-wealth-management-lexington",
+      "url": "/local-services/private-wealth-management-lexington",
+      "categorySlug": "private-wealth-management",
+      "categoryName": "Private Wealth Management",
+      "tags": [
+        "lexington",
+        "private-wealth-management"
+      ],
+      "excerpt": "Boutique advisory guidance for Lexington families, professionals, and business owners.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:35:09.344Z"
+    },
+    {
+      "id": "2df6f5dd-4af2-4fcb-9848-e315d946dcc0",
+      "title": "Investment Management in Boston",
+      "slug": "investment-management-boston",
+      "url": "/local-services/investment-management-boston",
+      "categorySlug": "investment-management",
+      "categoryName": "Investment Management",
+      "tags": [
+        "boston",
+        "investment-management"
+      ],
+      "excerpt": "Meridian Private Wealth delivers disciplined, tax-aware portfolio management for Boston individuals, families, and business owners.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:35:12.319Z"
+    },
+    {
+      "id": "a564c211-0614-41e4-9ced-bc98b4250cb9",
+      "title": "Investment Management in Cambridge",
+      "slug": "investment-management-cambridge",
+      "url": "/local-services/investment-management-cambridge",
+      "categorySlug": "investment-management",
+      "categoryName": "Investment Management",
+      "tags": [
+        "cambridge",
+        "investment-management"
+      ],
+      "excerpt": "Meridian Private Wealth delivers disciplined, tax-aware investment management for Cambridge individuals, families, and business owners.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:35:12.647Z"
+    },
+    {
+      "id": "816ae442-3b34-4c26-97e2-2a11ec8c88bf",
+      "title": "Investment Management in Brookline",
+      "slug": "investment-management-brookline",
+      "url": "/local-services/investment-management-brookline",
+      "categorySlug": "investment-management",
+      "categoryName": "Investment Management",
+      "tags": [
+        "brookline",
+        "investment-management"
+      ],
+      "excerpt": "Personalized investment management for Brookline individuals, families, and business owners.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:35:11.453Z"
+    },
+    {
+      "id": "b2572b21-e60d-4258-a81d-c4631a1a6dc8",
+      "title": "Investment Management in Newton",
+      "slug": "investment-management-newton",
+      "url": "/local-services/investment-management-newton",
+      "categorySlug": "investment-management",
+      "categoryName": "Investment Management",
+      "tags": [
+        "newton",
+        "investment-management"
+      ],
+      "excerpt": "Personalized investment management in Newton, built around your goals and delivered with full transparency.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:35:19.496Z"
+    },
+    {
+      "id": "34ddb1f1-42d8-4848-a5df-0dfe18a47c44",
+      "title": "Investment Management in Wellesley",
+      "slug": "investment-management-wellesley",
+      "url": "/local-services/investment-management-wellesley",
+      "categorySlug": "investment-management",
+      "categoryName": "Investment Management",
+      "tags": [
+        "wellesley",
+        "investment-management"
+      ],
+      "excerpt": "Personalized investment management for Wellesley families, professionals, and business owners.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:35:14.295Z"
+    },
+    {
+      "id": "1aa64e21-ede6-4194-aa0c-e6f78e6fdcb0",
+      "title": "Investment Management in Lexington",
+      "slug": "investment-management-lexington",
+      "url": "/local-services/investment-management-lexington",
+      "categorySlug": "investment-management",
+      "categoryName": "Investment Management",
+      "tags": [
+        "lexington",
+        "investment-management"
+      ],
+      "excerpt": "Boutique investment management built around your goals, not a product shelf.",
+      "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+      "updatedAt": "2026-12-11T04:35:22.531Z"
+    },
+    {
+      "id": "1671c23e-c171-41d8-a795-4435644082d3",
+      "title": "Retirement Planning in Boston",
+      "slug": "retirement-planning-boston",
+      "url": "/local-services/retirement-planning-boston",
+      "categorySlug": "retirement-planning",
+      "categoryName": "Retirement Planning",
+      "tags": [
+        "boston",
+        "retirement-planning"
+      ],
+      "excerpt": "Boston families and professionals trust Meridian Private Wealth for disciplined, transparent retirement planning.",
+      "featuredImageUrl": "/assets/images/03-vb6gi-bzauxkke9wsspv2nnal8agtsv4f9arcn-28r3qitbanypdscuslbhy8yxmzo9toavloavd8vxoz8zr-36o2k5lzqx3zjqmas7k-kdle71imp2qeud1oq0gpfwkxhhqm2-jucwqxumqaeakkbgyvlpkfkkguvquf75z7f6ktrrdq-oh4b162wiiwhgm-f22e169c416c.jpg",
+      "updatedAt": "2026-12-11T04:35:22.940Z"
+    },
+    {
+      "id": "3a4c98d9-5db5-413a-be38-584b342fdcb5",
+      "title": "Retirement Planning in Cambridge",
+      "slug": "retirement-planning-cambridge",
+      "url": "/local-services/retirement-planning-cambridge",
+      "categorySlug": "retirement-planning",
+      "categoryName": "Retirement Planning",
+      "tags": [
+        "cambridge",
+        "retirement-planning"
+      ],
+      "excerpt": "Meridian Private Wealth helps Cambridge professionals, families, and business owners build disciplined, tax-efficient retirement strategies.",
+      "featuredImageUrl": "/assets/images/03-vb6gi-bzauxkke9wsspv2nnal8agtsv4f9arcn-28r3qitbanypdscuslbhy8yxmzo9toavloavd8vxoz8zr-36o2k5lzqx3zjqmas7k-kdle71imp2qeud1oq0gpfwkxhhqm2-jucwqxumqaeakkbgyvlpkfkkguvquf75z7f6ktrrdq-oh4b162wiiwhgm-f22e169c416c.jpg",
+      "updatedAt": "2026-12-11T04:35:27.473Z"
+    },
+    {
+      "id": "6cb9a52b-d606-4285-8227-8aaeb149a46b",
+      "title": "Retirement Planning in Brookline",
+      "slug": "retirement-planning-brookline",
+      "url": "/local-services/retirement-planning-brookline",
+      "categorySlug": "retirement-planning",
+      "categoryName": "Retirement Planning",
+      "tags": [
+        "brookline",
+        "retirement-planning"
+      ],
+      "excerpt": "Meridian Private Wealth helps Brookline individuals, families, and business owners build disciplined, tax-efficient retirement strategies.",
+      "featuredImageUrl": "/assets/images/03-vb6gi-bzauxkke9wsspv2nnal8agtsv4f9arcn-28r3qitbanypdscuslbhy8yxmzo9toavloavd8vxoz8zr-36o2k5lzqx3zjqmas7k-kdle71imp2qeud1oq0gpfwkxhhqm2-jucwqxumqaeakkbgyvlpkfkkguvquf75z7f6ktrrdq-oh4b162wiiwhgm-f22e169c416c.jpg",
+      "updatedAt": "2026-12-11T04:35:45.269Z"
+    },
+    {
+      "id": "4ca94341-3b66-43d6-86fc-09c1c2973f61",
+      "title": "Retirement Planning in Newton",
+      "slug": "retirement-planning-newton",
+      "url": "/local-services/retirement-planning-newton",
+      "categorySlug": "retirement-planning",
+      "categoryName": "Retirement Planning",
+      "tags": [
+        "newton",
+        "retirement-planning"
+      ],
+      "excerpt": "Personalized retirement planning in Newton built around your goals, your timeline, and your tax situation.",
+      "featuredImageUrl": "/assets/images/03-vb6gi-bzauxkke9wsspv2nnal8agtsv4f9arcn-28r3qitbanypdscuslbhy8yxmzo9toavloavd8vxoz8zr-36o2k5lzqx3zjqmas7k-kdle71imp2qeud1oq0gpfwkxhhqm2-jucwqxumqaeakkbgyvlpkfkkguvquf75z7f6ktrrdq-oh4b162wiiwhgm-f22e169c416c.jpg",
+      "updatedAt": "2026-12-11T04:35:30.120Z"
+    },
+    {
+      "id": "64a2f3d0-74ea-4af7-aa35-8ba1d5b36ad2",
+      "title": "Retirement Planning in Wellesley",
+      "slug": "retirement-planning-wellesley",
+      "url": "/local-services/retirement-planning-wellesley",
+      "categorySlug": "retirement-planning",
+      "categoryName": "Retirement Planning",
+      "tags": [
+        "wellesley",
+        "retirement-planning"
+      ],
+      "excerpt": "Meridian Private Wealth helps Wellesley individuals, families, and business owners build disciplined, tax-efficient retirement strategies.",
+      "featuredImageUrl": "/assets/images/03-vb6gi-bzauxkke9wsspv2nnal8agtsv4f9arcn-28r3qitbanypdscuslbhy8yxmzo9toavloavd8vxoz8zr-36o2k5lzqx3zjqmas7k-kdle71imp2qeud1oq0gpfwkxhhqm2-jucwqxumqaeakkbgyvlpkfkkguvquf75z7f6ktrrdq-oh4b162wiiwhgm-f22e169c416c.jpg",
+      "updatedAt": "2026-12-11T04:35:37.309Z"
+    },
+    {
+      "id": "4f52d6a7-ac76-4cae-95b6-00d117053e63",
+      "title": "Retirement Planning in Lexington",
+      "slug": "retirement-planning-lexington",
+      "url": "/local-services/retirement-planning-lexington",
+      "categorySlug": "retirement-planning",
+      "categoryName": "Retirement Planning",
+      "tags": [
+        "lexington",
+        "retirement-planning"
+      ],
+      "excerpt": "Retirement planning built around your life, not a product. Meridian Private Wealth helps Lexington families, professionals, and business owners turn decades.",
+      "featuredImageUrl": "/assets/images/03-vb6gi-bzauxkke9wsspv2nnal8agtsv4f9arcn-28r3qitbanypdscuslbhy8yxmzo9toavloavd8vxoz8zr-36o2k5lzqx3zjqmas7k-kdle71imp2qeud1oq0gpfwkxhhqm2-jucwqxumqaeakkbgyvlpkfkkguvquf75z7f6ktrrdq-oh4b162wiiwhgm-f22e169c416c.jpg",
+      "updatedAt": "2026-12-11T04:35:49.905Z"
+    },
+    {
+      "id": "2c470044-d418-4617-b722-3f6fe2884453",
+      "title": "Financial Planning in Boston",
+      "slug": "financial-planning-boston",
+      "url": "/local-services/financial-planning-boston",
+      "categorySlug": "financial-planning",
+      "categoryName": "Financial Planning",
+      "tags": [
+        "boston",
+        "financial-planning"
+      ],
+      "excerpt": "Boutique wealth management and comprehensive financial planning for Boston individuals, families, and business owners.",
+      "featuredImageUrl": "/assets/images/01-643028vz1uhzjmiqahwmifvukpv-j5wq9nyx1wunbykwcnopp-1ynj09a84sfaocd6u80chmvabgcmqwjmbpddyq9g48i22zrgudyvscotkjbhgpnp0slp0s9zonysve-bqa-cr2hlapxmptot6tbr1iuwl8qwck4zrkt-rzme7dysws0k8o5smt2kg6c7mo-3d5d08e38388.jpg",
+      "updatedAt": "2026-12-11T04:35:45.631Z"
+    },
+    {
+      "id": "85282383-2ceb-4365-8404-93af493125eb",
+      "title": "Financial Planning in Cambridge",
+      "slug": "financial-planning-cambridge",
+      "url": "/local-services/financial-planning-cambridge",
+      "categorySlug": "financial-planning",
+      "categoryName": "Financial Planning",
+      "tags": [
+        "cambridge",
+        "financial-planning"
+      ],
+      "excerpt": "Meridian Private Wealth delivers personalized financial planning in Cambridge for individuals, families, and business owners.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:35:53.642Z"
+    },
+    {
+      "id": "85595f00-a9fd-41c7-b77a-9d714d94d903",
+      "title": "Financial Planning in Brookline",
+      "slug": "financial-planning-brookline",
+      "url": "/local-services/financial-planning-brookline",
+      "categorySlug": "financial-planning",
+      "categoryName": "Financial Planning",
+      "tags": [
+        "brookline",
+        "financial-planning"
+      ],
+      "excerpt": "Meridian Private Wealth delivers personalized financial planning in Brookline for individuals, families, and business owners.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:35:54.911Z"
+    },
+    {
+      "id": "94e8ba77-de87-4d58-a892-990e41f14073",
+      "title": "Financial Planning in Newton",
+      "slug": "financial-planning-newton",
+      "url": "/local-services/financial-planning-newton",
+      "categorySlug": "financial-planning",
+      "categoryName": "Financial Planning",
+      "tags": [
+        "newton",
+        "financial-planning"
+      ],
+      "excerpt": "Meridian Private Wealth delivers disciplined, personalized financial planning in Newton for individuals, families, and business owners.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:36:00.195Z"
+    },
+    {
+      "id": "856d563b-3731-4ab4-af6a-41af6ac07e95",
+      "title": "Financial Planning in Wellesley",
+      "slug": "financial-planning-wellesley",
+      "url": "/local-services/financial-planning-wellesley",
+      "categorySlug": "financial-planning",
+      "categoryName": "Financial Planning",
+      "tags": [
+        "wellesley",
+        "financial-planning"
+      ],
+      "excerpt": "Boutique wealth management and comprehensive financial planning for Wellesley individuals, families, and business owners.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:36:07.413Z"
+    },
+    {
+      "id": "2768568e-cc32-48ce-aeee-3ba9dc77952b",
+      "title": "Financial Planning in Lexington",
+      "slug": "financial-planning-lexington",
+      "url": "/local-services/financial-planning-lexington",
+      "categorySlug": "financial-planning",
+      "categoryName": "Financial Planning",
+      "tags": [
+        "lexington",
+        "financial-planning"
+      ],
+      "excerpt": "Meridian Private Wealth delivers personalized financial planning in Lexington for individuals, families, and business owners.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:36:05.723Z"
+    },
+    {
+      "id": "ebe28970-32ff-4627-9fcf-f64c9dbb271a",
+      "title": "Estate Planning Coordination in Boston",
+      "slug": "estate-planning-coordination-boston",
+      "url": "/local-services/estate-planning-coordination-boston",
+      "categorySlug": "estate-planning-coordination",
+      "categoryName": "Estate Planning Coordination",
+      "tags": [
+        "boston",
+        "estate-planning-coordination"
+      ],
+      "excerpt": "Meridian Private Wealth helps Boston families and professionals align their estates with their long-term goals.",
+      "featuredImageUrl": "/assets/images/04-hr-7ywny38d9knwr6cwewr-rp9z-w85capvncjenn4ysms4jzcu-pzo1zgp6xuviwpzbs8rc8fso4qkhzuilbouvmgsft7icyg6wifv8apfanuucpmwtdoyjyjokbl-h-opoystd6ltljvggek6jjuiz-kzvbjz1lwk8ppbf1ywjkdkyvccm5irfcowx8pg-a46fc185d498.jpg",
+      "updatedAt": "2026-12-11T04:36:21.035Z"
+    },
+    {
+      "id": "b05f6648-b8d4-470a-b729-025256b270d7",
+      "title": "Estate Planning Coordination in Cambridge",
+      "slug": "estate-planning-coordination-cambridge",
+      "url": "/local-services/estate-planning-coordination-cambridge",
+      "categorySlug": "estate-planning-coordination",
+      "categoryName": "Estate Planning Coordination",
+      "tags": [
+        "cambridge",
+        "estate-planning-coordination"
+      ],
+      "excerpt": "Meridian Private Wealth helps Cambridge families and professionals align their estates with their long-term goals.",
+      "featuredImageUrl": "/assets/images/04-hr-7ywny38d9knwr6cwewr-rp9z-w85capvncjenn4ysms4jzcu-pzo1zgp6xuviwpzbs8rc8fso4qkhzuilbouvmgsft7icyg6wifv8apfanuucpmwtdoyjyjokbl-h-opoystd6ltljvggek6jjuiz-kzvbjz1lwk8ppbf1ywjkdkyvccm5irfcowx8pg-a46fc185d498.jpg",
+      "updatedAt": "2026-12-11T04:36:14.201Z"
+    },
+    {
+      "id": "fd0d4ce5-ac1d-41cb-886a-583b2000d0e7",
+      "title": "Estate Planning Coordination in Brookline",
+      "slug": "estate-planning-coordination-brookline",
+      "url": "/local-services/estate-planning-coordination-brookline",
+      "categorySlug": "estate-planning-coordination",
+      "categoryName": "Estate Planning Coordination",
+      "tags": [
+        "brookline",
+        "estate-planning-coordination"
+      ],
+      "excerpt": "Boutique wealth guidance, right here in Brookline. Meridian Private Wealth coordinates every moving part of your estate plan so your legacy protects.",
+      "featuredImageUrl": "/assets/images/04-hr-7ywny38d9knwr6cwewr-rp9z-w85capvncjenn4ysms4jzcu-pzo1zgp6xuviwpzbs8rc8fso4qkhzuilbouvmgsft7icyg6wifv8apfanuucpmwtdoyjyjokbl-h-opoystd6ltljvggek6jjuiz-kzvbjz1lwk8ppbf1ywjkdkyvccm5irfcowx8pg-a46fc185d498.jpg",
+      "updatedAt": "2026-12-11T04:36:22.384Z"
+    },
+    {
+      "id": "867cd6c8-1388-4b73-af09-f8a4903f76f1",
+      "title": "Estate Planning Coordination in Newton",
+      "slug": "estate-planning-coordination-newton",
+      "url": "/local-services/estate-planning-coordination-newton",
+      "categorySlug": "estate-planning-coordination",
+      "categoryName": "Estate Planning Coordination",
+      "tags": [
+        "newton",
+        "estate-planning-coordination"
+      ],
+      "excerpt": "Meridian Private Wealth helps Newton families and business owners align estates, investments, and legacy goals with disciplined, tax-aware coordination.",
+      "featuredImageUrl": "/assets/images/04-hr-7ywny38d9knwr6cwewr-rp9z-w85capvncjenn4ysms4jzcu-pzo1zgp6xuviwpzbs8rc8fso4qkhzuilbouvmgsft7icyg6wifv8apfanuucpmwtdoyjyjokbl-h-opoystd6ltljvggek6jjuiz-kzvbjz1lwk8ppbf1ywjkdkyvccm5irfcowx8pg-a46fc185d498.jpg",
+      "updatedAt": "2026-12-11T04:36:21.797Z"
+    },
+    {
+      "id": "c5725475-eed9-40f6-87f4-efe2e98373dc",
+      "title": "Estate Planning Coordination in Wellesley",
+      "slug": "estate-planning-coordination-wellesley",
+      "url": "/local-services/estate-planning-coordination-wellesley",
+      "categorySlug": "estate-planning-coordination",
+      "categoryName": "Estate Planning Coordination",
+      "tags": [
+        "wellesley",
+        "estate-planning-coordination"
+      ],
+      "excerpt": "Boutique wealth guidance for Wellesley families and business owners. We align your estate plan with your investments, taxes, and legacy goals.",
+      "featuredImageUrl": "/assets/images/04-hr-7ywny38d9knwr6cwewr-rp9z-w85capvncjenn4ysms4jzcu-pzo1zgp6xuviwpzbs8rc8fso4qkhzuilbouvmgsft7icyg6wifv8apfanuucpmwtdoyjyjokbl-h-opoystd6ltljvggek6jjuiz-kzvbjz1lwk8ppbf1ywjkdkyvccm5irfcowx8pg-a46fc185d498.jpg",
+      "updatedAt": "2026-12-11T04:36:30.074Z"
+    },
+    {
+      "id": "b579a422-1b9a-4728-ad68-d5e4fef57602",
+      "title": "Estate Planning Coordination in Lexington",
+      "slug": "estate-planning-coordination-lexington",
+      "url": "/local-services/estate-planning-coordination-lexington",
+      "categorySlug": "estate-planning-coordination",
+      "categoryName": "Estate Planning Coordination",
+      "tags": [
+        "lexington",
+        "estate-planning-coordination"
+      ],
+      "excerpt": "Meridian Private Wealth helps Lexington families and professionals align wills, trusts, and beneficiary structures with their broader financial plan.",
+      "featuredImageUrl": "/assets/images/04-hr-7ywny38d9knwr6cwewr-rp9z-w85capvncjenn4ysms4jzcu-pzo1zgp6xuviwpzbs8rc8fso4qkhzuilbouvmgsft7icyg6wifv8apfanuucpmwtdoyjyjokbl-h-opoystd6ltljvggek6jjuiz-kzvbjz1lwk8ppbf1ywjkdkyvccm5irfcowx8pg-a46fc185d498.jpg",
+      "updatedAt": "2026-12-11T04:36:31.525Z"
+    },
+    {
+      "id": "ce7b2d46-7069-4fb9-be14-80f2c3ce9938",
+      "title": "Tax Planning Strategies in Boston",
+      "slug": "tax-planning-strategies-boston",
+      "url": "/local-services/tax-planning-strategies-boston",
+      "categorySlug": "tax-planning-strategies",
+      "categoryName": "Tax Planning Strategies",
+      "tags": [
+        "boston",
+        "tax-planning-strategies"
+      ],
+      "excerpt": "Meridian Private Wealth delivers disciplined, tax-efficient wealth management for Boston individuals, families, and business owners.",
+      "featuredImageUrl": "/assets/images/home__product-grid__card-image-4.jpg",
+      "updatedAt": "2026-12-11T04:36:31.772Z"
+    },
+    {
+      "id": "b0ea5d6f-fa1f-4075-ac38-4e5b449baae8",
+      "title": "Tax Planning Strategies in Cambridge",
+      "slug": "tax-planning-strategies-cambridge",
+      "url": "/local-services/tax-planning-strategies-cambridge",
+      "categorySlug": "tax-planning-strategies",
+      "categoryName": "Tax Planning Strategies",
+      "tags": [
+        "cambridge",
+        "tax-planning-strategies"
+      ],
+      "excerpt": "Meridian Private Wealth helps Cambridge professionals, families, and business owners keep more of what they earn through disciplined, tax-efficient planning.",
+      "featuredImageUrl": "/assets/images/home__product-grid__card-image-4.jpg",
+      "updatedAt": "2026-12-11T04:36:38.816Z"
+    },
+    {
+      "id": "56c36478-1abd-4bdf-9f9b-16d01b67d014",
+      "title": "Tax Planning Strategies in Brookline",
+      "slug": "tax-planning-strategies-brookline",
+      "url": "/local-services/tax-planning-strategies-brookline",
+      "categorySlug": "tax-planning-strategies",
+      "categoryName": "Tax Planning Strategies",
+      "tags": [
+        "brookline",
+        "tax-planning-strategies"
+      ],
+      "excerpt": "Personalized, tax-efficient wealth planning built around your goals in Brookline.",
+      "featuredImageUrl": "/assets/images/home__product-grid__card-image-4.jpg",
+      "updatedAt": "2026-12-11T04:36:41.011Z"
+    },
+    {
+      "id": "28f3e279-4c78-4c59-b077-be182d93f0b9",
+      "title": "Tax Planning Strategies in Newton",
+      "slug": "tax-planning-strategies-newton",
+      "url": "/local-services/tax-planning-strategies-newton",
+      "categorySlug": "tax-planning-strategies",
+      "categoryName": "Tax Planning Strategies",
+      "tags": [
+        "newton",
+        "tax-planning-strategies"
+      ],
+      "excerpt": "Meridian Private Wealth helps Newton individuals, families, and business owners keep more of what they earn through disciplined, tax-efficient planning.",
+      "featuredImageUrl": "/assets/images/home__product-grid__card-image-4.jpg",
+      "updatedAt": "2026-12-11T04:36:41.805Z"
+    },
+    {
+      "id": "b724e71f-b49c-4c70-a6b5-c03354e78f63",
+      "title": "Tax Planning Strategies in Wellesley",
+      "slug": "tax-planning-strategies-wellesley",
+      "url": "/local-services/tax-planning-strategies-wellesley",
+      "categorySlug": "tax-planning-strategies",
+      "categoryName": "Tax Planning Strategies",
+      "tags": [
+        "wellesley",
+        "tax-planning-strategies"
+      ],
+      "excerpt": "Meridian Private Wealth helps Wellesley individuals, families, and business owners keep more of what they earn through disciplined, tax-efficient planning.",
+      "featuredImageUrl": "/assets/images/home__product-grid__card-image-4.jpg",
+      "updatedAt": "2026-12-11T04:36:49.302Z"
+    },
+    {
+      "id": "e129a4cd-c131-4def-9c21-b575b57daa8a",
+      "title": "Tax Planning Strategies in Lexington",
+      "slug": "tax-planning-strategies-lexington",
+      "url": "/local-services/tax-planning-strategies-lexington",
+      "categorySlug": "tax-planning-strategies",
+      "categoryName": "Tax Planning Strategies",
+      "tags": [
+        "lexington",
+        "tax-planning-strategies"
+      ],
+      "excerpt": "Personalized tax planning strategies in Lexington from a boutique advisory firm that puts your long-term goals first.",
+      "featuredImageUrl": "/assets/images/home__product-grid__card-image-4.jpg",
+      "updatedAt": "2026-12-11T04:36:48.782Z"
+    },
+    {
+      "id": "75dc60bc-5009-4be8-9d04-2b382ca8133f",
+      "title": "Business Succession Planning in Boston",
+      "slug": "business-succession-planning-boston",
+      "url": "/local-services/business-succession-planning-boston",
+      "categorySlug": "business-succession-planning",
+      "categoryName": "Business Succession Planning",
+      "tags": [
+        "boston",
+        "business-succession-planning"
+      ],
+      "excerpt": "Meridian Private Wealth helps Boston business owners design succession plans that protect value, family legacy, and financial independence.",
+      "featuredImageUrl": "/assets/images/01-643028vz1uhzjmiqahwmifvukpv-j5wq9nyx1wunbykwcnopp-1ynj09a84sfaocd6u80chmvabgcmqwjmbpddyq9g48i22zrgudyvscotkjbhgpnp0slp0s9zonysve-bqa-cr2hlapxmptot6tbr1iuwl8qwck4zrkt-rzme7dysws0k8o5smt2kg6c7mo-3d5d08e38388.jpg",
+      "updatedAt": "2026-12-11T04:36:53.763Z"
+    },
+    {
+      "id": "42f0d325-6165-4099-86ad-da60d461c38e",
+      "title": "Business Succession Planning in Cambridge",
+      "slug": "business-succession-planning-cambridge",
+      "url": "/local-services/business-succession-planning-cambridge",
+      "categorySlug": "business-succession-planning",
+      "categoryName": "Business Succession Planning",
+      "tags": [
+        "cambridge",
+        "business-succession-planning"
+      ],
+      "excerpt": "Meridian Private Wealth helps Cambridge business owners design succession plans that protect their company's value and their family's future.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:36:56.886Z"
+    },
+    {
+      "id": "6a533cc7-4b87-48de-950b-9c8651209324",
+      "title": "Business Succession Planning in Brookline",
+      "slug": "business-succession-planning-brookline",
+      "url": "/local-services/business-succession-planning-brookline",
+      "categorySlug": "business-succession-planning",
+      "categoryName": "Business Succession Planning",
+      "tags": [
+        "brookline",
+        "business-succession-planning"
+      ],
+      "excerpt": "Meridian Private Wealth helps Brookline business owners design succession plans that protect value, preserve family legacy, and fund the next chapter.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:36:59.684Z"
+    },
+    {
+      "id": "97e1e78b-b2ac-4a38-a6b7-37d506769611",
+      "title": "Business Succession Planning in Newton",
+      "slug": "business-succession-planning-newton",
+      "url": "/local-services/business-succession-planning-newton",
+      "categorySlug": "business-succession-planning",
+      "categoryName": "Business Succession Planning",
+      "tags": [
+        "newton",
+        "business-succession-planning"
+      ],
+      "excerpt": "Meridian Private Wealth helps Newton business owners build succession plans that protect value, preserve family legacy, and transition ownership.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:37:07.485Z"
+    },
+    {
+      "id": "880fb235-ae8e-4742-b409-5cece306c428",
+      "title": "Business Succession Planning in Wellesley",
+      "slug": "business-succession-planning-wellesley",
+      "url": "/local-services/business-succession-planning-wellesley",
+      "categorySlug": "business-succession-planning",
+      "categoryName": "Business Succession Planning",
+      "tags": [
+        "wellesley",
+        "business-succession-planning"
+      ],
+      "excerpt": "Thoughtful, tax-aware transition strategies for Wellesley business owners.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:37:05.242Z"
+    },
+    {
+      "id": "2ed13046-7cac-43a0-8f06-068fa00e9801",
+      "title": "Business Succession Planning in Lexington",
+      "slug": "business-succession-planning-lexington",
+      "url": "/local-services/business-succession-planning-lexington",
+      "categorySlug": "business-succession-planning",
+      "categoryName": "Business Succession Planning",
+      "tags": [
+        "lexington",
+        "business-succession-planning"
+      ],
+      "excerpt": "Meridian Private Wealth helps Lexington business owners design succession plans that protect their legacy and their enterprise value.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:37:10.986Z"
+    },
+    {
+      "id": "0c96868d-82bf-4ead-96f6-47340cf85904",
+      "title": "Portfolio Management in Boston",
+      "slug": "portfolio-management-boston",
+      "url": "/local-services/portfolio-management-boston",
+      "categorySlug": "portfolio-management",
+      "categoryName": "Portfolio Management",
+      "tags": [
+        "boston",
+        "portfolio-management"
+      ],
+      "excerpt": "Meridian Private Wealth delivers disciplined, personalized portfolio management for Boston individuals, families, and business owners.",
+      "featuredImageUrl": "/assets/images/01-643028vz1uhzjmiqahwmifvukpv-j5wq9nyx1wunbykwcnopp-1ynj09a84sfaocd6u80chmvabgcmqwjmbpddyq9g48i22zrgudyvscotkjbhgpnp0slp0s9zonysve-bqa-cr2hlapxmptot6tbr1iuwl8qwck4zrkt-rzme7dysws0k8o5smt2kg6c7mo-3d5d08e38388.jpg",
+      "updatedAt": "2026-12-11T04:37:14.049Z"
+    },
+    {
+      "id": "494b3fe4-a1ae-4bd0-8706-9a7895132303",
+      "title": "Portfolio Management in Cambridge",
+      "slug": "portfolio-management-cambridge",
+      "url": "/local-services/portfolio-management-cambridge",
+      "categorySlug": "portfolio-management",
+      "categoryName": "Portfolio Management",
+      "tags": [
+        "cambridge",
+        "portfolio-management"
+      ],
+      "excerpt": "Meridian Private Wealth delivers disciplined, tax-aware portfolio management for Cambridge investors.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:37:18.531Z"
+    },
+    {
+      "id": "25ffee3a-c2fa-4768-aede-3622dc5b9737",
+      "title": "Portfolio Management in Brookline",
+      "slug": "portfolio-management-brookline",
+      "url": "/local-services/portfolio-management-brookline",
+      "categorySlug": "portfolio-management",
+      "categoryName": "Portfolio Management",
+      "tags": [
+        "brookline",
+        "portfolio-management"
+      ],
+      "excerpt": "Meridian Private Wealth delivers disciplined, personalized portfolio management in Brookline for individuals, families, and business owners.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:37:20.777Z"
+    },
+    {
+      "id": "f8a209bb-b588-4065-9c8f-aff17de18797",
+      "title": "Portfolio Management in Newton",
+      "slug": "portfolio-management-newton",
+      "url": "/local-services/portfolio-management-newton",
+      "categorySlug": "portfolio-management",
+      "categoryName": "Portfolio Management",
+      "tags": [
+        "newton",
+        "portfolio-management"
+      ],
+      "excerpt": "Meridian Private Wealth delivers disciplined, tax-aware portfolio management for Newton individuals, families, and business owners.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:37:22.790Z"
+    },
+    {
+      "id": "70a12d3c-4e70-47fd-b7fe-729b961b9241",
+      "title": "Portfolio Management in Wellesley",
+      "slug": "portfolio-management-wellesley",
+      "url": "/local-services/portfolio-management-wellesley",
+      "categorySlug": "portfolio-management",
+      "categoryName": "Portfolio Management",
+      "tags": [
+        "wellesley",
+        "portfolio-management"
+      ],
+      "excerpt": "Boutique portfolio management in Wellesley built on disciplined strategy and transparent advice.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:37:26.068Z"
+    },
+    {
+      "id": "99a35fb6-fbf0-4176-b91a-b964a87ee1b8",
+      "title": "Portfolio Management in Lexington",
+      "slug": "portfolio-management-lexington",
+      "url": "/local-services/portfolio-management-lexington",
+      "categorySlug": "portfolio-management",
+      "categoryName": "Portfolio Management",
+      "tags": [
+        "lexington",
+        "portfolio-management"
+      ],
+      "excerpt": "Meridian Private Wealth delivers specialized portfolio management in lexington in Lexington.",
+      "featuredImageUrl": null,
+      "updatedAt": "2026-12-11T04:37:22.419Z"
+    }
+  ]
+}

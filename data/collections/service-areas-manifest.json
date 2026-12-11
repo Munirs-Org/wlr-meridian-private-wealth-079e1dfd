@@ -1,0 +1,116 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-11T04:37:33.578Z",
+  "posts": [
+    {
+      "id": "3f91e402-71b8-40a9-8057-a6c14517b7ff",
+      "title": "Boston, Massachusetts, United States",
+      "slug": "boston-massachusetts-united-states",
+      "url": "/service-areas/boston-massachusetts-united-states",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Personalized wealth management in Boston built around your goals, your family, and your future.",
+      "featuredImageUrl": "/assets/cpt/fa9e1d628fe1a9b8.webp",
+      "updatedAt": "2026-12-11T04:35:07.092Z"
+    },
+    {
+      "id": "d39304d2-3ab5-4056-88fc-9b567da27fc6",
+      "title": "Cambridge",
+      "slug": "cambridge",
+      "url": "/service-areas/cambridge",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Boutique wealth management for Cambridge professionals, families, and business owners.",
+      "featuredImageUrl": "/assets/cpt/bbb74abcfae6ec7c.webp",
+      "updatedAt": "2026-12-11T04:35:02.398Z"
+    },
+    {
+      "id": "10625af6-4f97-4694-b7ac-a152c0537905",
+      "title": "Brookline",
+      "slug": "brookline",
+      "url": "/service-areas/brookline",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Boutique wealth management for Brookline individuals, families, and business owners.",
+      "featuredImageUrl": "/assets/cpt/63a4da59d938bd63.webp",
+      "updatedAt": "2026-12-11T04:34:58.659Z"
+    },
+    {
+      "id": "b4590638-cb55-4ba0-9853-818506c01120",
+      "title": "Newton",
+      "slug": "newton",
+      "url": "/service-areas/newton",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Meridian Private Wealth provides dedicated Wealth Management, Financial Advisory & Investment Planning — Meridian Private Wealth is a boutique financial.",
+      "featuredImageUrl": "/assets/cpt/4f010287fd9a977f.webp",
+      "updatedAt": "2026-12-11T04:35:14.300Z"
+    },
+    {
+      "id": "ec837d6e-a315-442d-a9e5-1a21dddf8328",
+      "title": "Wellesley",
+      "slug": "wellesley",
+      "url": "/service-areas/wellesley",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Personalized wealth management in Wellesley from a boutique advisory firm that puts your goals first.",
+      "featuredImageUrl": "/assets/cpt/dba31794c9798d72.webp",
+      "updatedAt": "2026-12-11T04:35:19.260Z"
+    },
+    {
+      "id": "6bcf0357-7f82-493a-bf7b-fb26694f7b86",
+      "title": "Lexington",
+      "slug": "lexington",
+      "url": "/service-areas/lexington",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Personalized wealth management in Lexington, built around your goals, your family, and your future.",
+      "featuredImageUrl": "/assets/cpt/5f7ea827b5c4a10e.webp",
+      "updatedAt": "2026-12-11T04:35:29.582Z"
+    },
+    {
+      "id": "baf8e761-122d-4bf5-8a9c-a2d5203b8cfc",
+      "title": "Concord",
+      "slug": "concord",
+      "url": "/service-areas/concord",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Personalized wealth management in Concord, delivered with discipline and transparency.",
+      "featuredImageUrl": "/assets/cpt/54cf15c0ecb0c816.webp",
+      "updatedAt": "2026-12-11T04:35:27.724Z"
+    },
+    {
+      "id": "5206fe92-743d-409e-91de-8848e92c3493",
+      "title": "Winchester",
+      "slug": "winchester",
+      "url": "/service-areas/winchester",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Personalized wealth management in Winchester from a boutique advisory team that puts your goals first.",
+      "featuredImageUrl": "/assets/cpt/22ecf780199e6c39.webp",
+      "updatedAt": "2026-12-11T04:35:31.610Z"
+    },
+    {
+      "id": "7007c07b-34ed-404a-b9f2-f69b53324cf1",
+      "title": "Massachusetts",
+      "slug": "massachusetts",
+      "url": "/service-areas/massachusetts",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Boutique advisory built around your goals, not a product shelf.",
+      "featuredImageUrl": "/assets/cpt/58cc59248fa99d38.webp",
+      "updatedAt": "2026-12-11T04:35:42.415Z"
+    }
+  ]
+}

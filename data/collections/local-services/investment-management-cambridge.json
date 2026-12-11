@@ -1,0 +1,292 @@
+{
+  "id": "a564c211-0614-41e4-9ced-bc98b4250cb9",
+  "title": "Investment Management in Cambridge",
+  "slug": "investment-management-cambridge",
+  "primaryKeyword": "investment management in cambridge",
+  "categoryId": "ebbe2ecd-78ca-4b1c-aff9-df1226a8ca89",
+  "categoryName": "Investment Management",
+  "categorySlug": "investment-management",
+  "tags": [
+    "cambridge",
+    "investment-management"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Schedule a Private Consultation",
+      "buttonLink": "/contact?service=Investment%20Management%20in%20Cambridge",
+      "buttonText": "Schedule a Private Consultation",
+      "description": "Speak with a Cambridge-focused advisor about your portfolio, retirement plan, and long-term wealth strategy. Meridian Private Wealth offers confidential consultations with prompt turnaround and no obligation."
+    },
+    "faqs": [
+      {
+        "answer": "We use a transparent, fee-based structure based on assets under management, disclosed fully in writing before you commit. There are no commissions or hidden product fees, and we show you all underlying fund costs during onboarding.",
+        "question": "What does investment management in Cambridge cost with Meridian Private Wealth?"
+      },
+      {
+        "answer": "Yes. Concentrated equity is common among Cambridge professionals in biotech, technology, and academia. We build staged diversification plans, manage 10b5-1 timing considerations, and coordinate with your CPA to manage the tax impact of unwinding large positions.",
+        "question": "Do you work with Cambridge clients who hold concentrated company stock?"
+      },
+      {
+        "answer": "Absolutely. Tax-efficient wealth management requires alignment across your full team. We regularly collaborate with CPAs and estate attorneys on withdrawal sequencing, charitable strategies, trusts, and beneficiary designations, or we can introduce you to vetted local professionals.",
+        "question": "Can Meridian coordinate with my existing CPA or estate attorney?"
+      },
+      {
+        "answer": "Our boutique model is designed for meaningful, long-term relationships. Minimums vary by engagement type, and we assess fit during the initial consultation based on the complexity of your situation, not just the size of your portfolio. Contact us to discuss your specific circumstances.",
+        "question": "Is there a minimum investment to become a client?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Investment%20Management%20in%20Cambridge",
+      "ctaText": "Schedule a Private Consultation",
+      "headline": "Investment Management in Cambridge",
+      "subheadline": "Meridian Private Wealth delivers disciplined, tax-aware investment management for Cambridge individuals, families, and business owners. Transparent advice, personalized strategy, and a fiduciary mindset at every step."
+    },
+    "phone": "+1 (617) 555-0182",
+    "slots": {
+      "cta_banner_text": "Ready to take a disciplined approach to your wealth? Schedule a private consultation with Meridian Private Wealth today.",
+      "intro_paragraph": "Meridian Private Wealth provides personalized investment management in Cambridge, combining disciplined portfolio strategy with retirement, estate, and tax-efficient planning. Our boutique advisory team serves individuals, families, and business owners who want transparent advice and lasting results.",
+      "local_area_paragraph": "From our headquarters serving Cambridge and the surrounding communities, our advisory team works with clients throughout the area, offering in-person and virtual consultations with prompt turnaround on every request.",
+      "related_services_note": "We also serve clients in neighboring communities. Explore our investment management services in Brookline or view our full Cambridge service area page for details."
+    },
+    "excerpt": "Meridian Private Wealth delivers disciplined, tax-aware investment management for Cambridge individuals, families, and business owners. Transparent advice, pers",
+    "process": {
+      "steps": [
+        {
+          "title": "Private Discovery Consultation",
+          "stepNumber": 1,
+          "description": "We meet to understand your goals, income streams, concentrated positions, tax situation, and family priorities, with no cost or obligation at this stage."
+        },
+        {
+          "title": "Comprehensive Plan & Portfolio Design",
+          "stepNumber": 2,
+          "description": "Our team delivers a written financial plan and a customized Investment Policy Statement, including asset allocation, tax strategies, and estate coordination recommendations."
+        },
+        {
+          "title": "Ongoing Management & Quarterly Reviews",
+          "stepNumber": 3,
+          "description": "We implement, monitor, rebalance, and report on a defined schedule, adjusting strategy as markets, tax law, and your life circumstances evolve."
+        }
+      ],
+      "headline": "Your Path to Disciplined Investment Management"
+    },
+    "features": [
+      {
+        "title": "Personalized Portfolio Strategy",
+        "description": "Every portfolio is built around your goals, tax position, and time horizon, with a written Investment Policy Statement governing every decision."
+      },
+      {
+        "title": "Tax-Efficient Wealth Management",
+        "description": "Tax-loss harvesting, asset location optimization, and withdrawal sequencing designed to reduce tax drag and keep more of your returns compounding."
+      },
+      {
+        "title": "Transparent, Fiduciary Advice",
+        "description": "Clear fee disclosure, no proprietary product bias, and quarterly reporting so you always know exactly where your wealth stands."
+      }
+    ],
+    "overview": [
+      "Meridian Private Wealth provides investment management in Cambridge through a boutique advisory model built on transparency, discipline, and long-term relationships. Rather than one-size-fits-all portfolios, we construct customized investment strategies that reflect each client's goals, time horizon, liquidity needs, and tax position, whether the priority is retirement income, wealth transfer, or capital growth.",
+      "Our methodology begins with a comprehensive financial assessment covering income streams, concentrated positions, estate considerations, and risk tolerance. From there, we design a diversified portfolio architecture using institutional-grade asset allocation research, periodic rebalancing, and tax-loss harvesting designed to keep more of your returns compounding over time.",
+      "Clients across Cambridge and the greater Boston area rely on Meridian for measurable outcomes: coordinated retirement and estate plans, reduced portfolio tax drag, and clear quarterly reporting that shows exactly where every dollar stands. The result is confident decision-making supported by a dedicated advisory team that knows your full financial picture."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "bullets": [
+          "Concentrated equity and stock-compensation expertise",
+          "Integrated retirement, estate, and tax-aware planning",
+          "Low client-to-advisor ratios for true personalized service",
+          "Fee transparency with no proprietary product bias"
+        ],
+        "eyebrow": "Local Context",
+        "heading": "Why Cambridge Investors Choose Boutique Investment Management",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Cambridge is home to a uniquely complex investor base: university faculty with concentrated deferred compensation, biotech and technology executives holding appreciated equity, entrepreneurs navigating liquidity events, and multi-generational families stewarding long-term wealth. These situations demand more than a robo-advisor allocation; they require planning that integrates tax exposure, equity compensation, and estate coordination into a single strategy.",
+          "Meridian Private Wealth was built for exactly this challenge. As a boutique advisory firm, we cap our client roster to preserve personalized service, and every portfolio is constructed around your specific goals rather than a model delivered from a national template. The outcome is investment management that adapts as your career, family, and balance sheet evolve."
+        ]
+      },
+      {
+        "id": "approach",
+        "stats": [
+          {
+            "label": "Formal performance reviews",
+            "value": "Quarterly"
+          },
+          {
+            "label": "Fee transparency, no hidden costs",
+            "value": "100%"
+          },
+          {
+            "label": "Investment Policy Statement per client",
+            "value": "Written"
+          }
+        ],
+        "bullets": [
+          "Written Investment Policy Statement for every client",
+          "Systematic rebalancing and tax-loss harvesting",
+          "Asset location optimization across account types",
+          "Quarterly performance and planning reviews"
+        ],
+        "eyebrow": "Our Methodology",
+        "heading": "A Disciplined Portfolio Architecture Built Around Your Goals",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Every Meridian strategy begins with a written Investment Policy Statement that codifies your objectives, risk parameters, liquidity needs, and rebalancing rules. Portfolios are diversified across equities, fixed income, and alternatives, with asset allocation grounded in institutional research and stress-tested against downside scenarios before a single trade is placed.",
+          "Ongoing management is where discipline compounds. We rebalance on a defined schedule rather than by emotion, harvest tax losses opportunistically, coordinate asset location across taxable and retirement accounts, and review concentrated positions before they create avoidable tax or risk exposure. Quarterly reviews keep strategy and life changes aligned."
+        ]
+      },
+      {
+        "id": "deliverables",
+        "table": {
+          "rows": [
+            [
+              "Investment Policy Statement",
+              "Goals, risk parameters, rebalancing rules",
+              "At onboarding, reviewed annually"
+            ],
+            [
+              "Consolidated Performance Report",
+              "Returns, allocation, tax drag analysis",
+              "Quarterly"
+            ],
+            [
+              "Retirement Income Roadmap",
+              "Withdrawal sequencing, income streams",
+              "Annual and at major life events"
+            ],
+            [
+              "Estate & Tax Coordination",
+              "Beneficiary review, CPA/attorney alignment",
+              "Ongoing as needed"
+            ]
+          ],
+          "headers": [
+            "Deliverable",
+            "What It Includes",
+            "Typical Cadence"
+          ]
+        },
+        "eyebrow": "What You Receive",
+        "heading": "Deliverables That Go Beyond the Portfolio",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Investment management at Meridian is a component of a comprehensive plan, never a standalone product. Clients receive a coordinated retirement income roadmap, estate planning coordination with your attorney and CPA, tax-efficient withdrawal sequencing, and clear reporting that consolidates accounts into one understandable picture.",
+          "Each engagement includes dedicated advisor access, prompt turnaround on questions and paperwork, and proactive monitoring for opportunities such as Roth conversion windows, charitable giving strategies, and business sale planning. You always know what we own, why we own it, and what it costs."
+        ]
+      },
+      {
+        "id": "criteria",
+        "bullets": [
+          "Confirm fiduciary status and fee structure in writing",
+          "Ask how concentrated stock and equity comp are handled",
+          "Verify tax integration with your CPA and estate attorney",
+          "Request sample reporting before committing"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "How to Evaluate an Investment Manager in Cambridge",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Choosing an investment manager is a long-term partnership, so the criteria should be structural, not cosmetic. Ask whether the firm is fee-only or commission-driven, whether advisors are fiduciaries in writing, and how the firm is compensated when recommending specific strategies. Transparency on fees and conflicts should be immediate and unambiguous.",
+          "Also examine the depth of the planning relationship. A manager who builds portfolios without understanding your equity compensation, business interests, or estate plan is solving the wrong problem. Meridian's engagement model starts with the full financial picture, which is why Cambridge clients frequently consolidate long-standing accounts with us after a single comprehensive review."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boston, Massachusetts, United States",
+      "Cambridge",
+      "Brookline",
+      "Newton",
+      "Wellesley",
+      "Lexington",
+      "Concord",
+      "Winchester",
+      "Massachusetts"
+    ],
+    "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in Cambridge",
+        "href": "/service-areas/cambridge",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "Cambridge",
+      "href": "/service-areas/cambridge"
+    }
+  },
+  "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+  "seoMetadata": {
+    "h1": "Investment Management in Cambridge",
+    "firstH2": "Explore Investment Management In Cambridge",
+    "schemas": [
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app/local-services/investment-management-cambridge",
+        "name": "Investment Management in Cambridge",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Meridian Private Wealth",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (617) 555-0182"
+        },
+        "description": "Discover investment management in cambridge with Meridian Private Wealth. Providing trusted solutions and prompt turnaround across Boston. Call today.",
+        "serviceType": "investment management in cambridge"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What does investment management in Cambridge cost with Meridian Private Wealth?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We use a transparent, fee-based structure based on assets under management, disclosed fully in writing before you commit. There are no commissions or hidden product fees, and we show you all underlying fund costs during onboarding.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you work with Cambridge clients who hold concentrated company stock?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Concentrated equity is common among Cambridge professionals in biotech, technology, and academia. We build staged diversification plans, manage 10b5-1 timing considerations, and coordinate with your CPA to manage the tax impact of unwinding large positions.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can Meridian coordinate with my existing CPA or estate attorney?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Tax-efficient wealth management requires alignment across your full team. We regularly collaborate with CPAs and estate attorneys on withdrawal sequencing, charitable strategies, trusts, and beneficiary designations, or we can introduce you to vetted local professionals.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is there a minimum investment to become a client?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our boutique model is designed for meaningful, long-term relationships. Minimums vary by engagement type, and we assess fit during the initial consultation based on the complexity of your situation, not just the size of your portfolio. Contact us to discuss your specific circumstances.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app",
+        "name": "Meridian Private Wealth",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (617) 555-0182",
+        "description": "Discover investment management in cambridge with Meridian Private Wealth. Providing trusted solutions and prompt turnaround across Boston. Call today."
+      }
+    ],
+    "metaTitle": "Meridian | Investment Management In Cambridge (HQ) |...",
+    "keywordDensity": 1.24,
+    "primaryKeyword": "investment management in cambridge",
+    "metaDescription": "Discover investment management in cambridge with Meridian Private Wealth. Providing trusted solutions and prompt turnaround across Boston. Call today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:35:12.647Z"
+}

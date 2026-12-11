@@ -1,0 +1,152 @@
+{
+  "postTypeSlug": "advisory-services",
+  "routePrefix": "/advisory-services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-11T04:37:33.576Z",
+  "posts": [
+    {
+      "id": "a4ef6ee2-c982-4abf-a71d-468f02cbe486",
+      "title": "Private Wealth Management",
+      "slug": "private-wealth-management",
+      "url": "/advisory-services/private-wealth-management",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Boutique advisory built around your balance sheet, your family, and your long-term goals.",
+      "featuredImageUrl": "/assets/cpt/06245feec9d30820.webp",
+      "updatedAt": "2026-12-11T04:34:59.183Z"
+    },
+    {
+      "id": "84e68b80-9455-4dc5-b921-d0280b225452",
+      "title": "Investment Management",
+      "slug": "investment-management",
+      "url": "/advisory-services/investment-management",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Disciplined, personalized investment management for individuals, families, and business owners across Boston and surrounding communities.",
+      "featuredImageUrl": "/assets/cpt/849170920022b594.webp",
+      "updatedAt": "2026-12-11T04:35:00.368Z"
+    },
+    {
+      "id": "a502be86-5cbe-4e0d-8a8e-357a9c3dfcbb",
+      "title": "Retirement Planning",
+      "slug": "retirement-planning",
+      "url": "/advisory-services/retirement-planning",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "A disciplined, personalized roadmap for the retirement you envision.",
+      "featuredImageUrl": "/assets/cpt/676bb5094b1e7a65.webp",
+      "updatedAt": "2026-12-11T04:34:59.271Z"
+    },
+    {
+      "id": "c06d854e-18fa-4d32-a9f9-00aa098a34cd",
+      "title": "Financial Planning",
+      "slug": "financial-planning",
+      "url": "/advisory-services/financial-planning",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Comprehensive financial planning from a boutique advisory firm serving Boston and surrounding communities.",
+      "featuredImageUrl": "/assets/cpt/e8448ffc42744f9e.webp",
+      "updatedAt": "2026-12-11T04:35:14.001Z"
+    },
+    {
+      "id": "988772af-8020-426c-8a80-0ba884e92b65",
+      "title": "Estate Planning Coordination",
+      "slug": "estate-planning-coordination",
+      "url": "/advisory-services/estate-planning-coordination",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Meridian Private Wealth delivers specialized estate planning coordination across Boston, Massachusetts, United States, Cambridge, Brookline, Newton.",
+      "featuredImageUrl": "/assets/cpt/4f4149e74c01c33b.webp",
+      "updatedAt": "2026-12-11T04:35:15.883Z"
+    },
+    {
+      "id": "f9950797-cc34-405b-b612-a2ca96800e5f",
+      "title": "Tax Planning Strategies",
+      "slug": "tax-planning-strategies",
+      "url": "/advisory-services/tax-planning-strategies",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Personalized tax planning strategies designed to preserve more of what you build.",
+      "featuredImageUrl": "/assets/cpt/b54ad98a76605d72.webp",
+      "updatedAt": "2026-12-11T04:35:13.945Z"
+    },
+    {
+      "id": "ee33fcd0-f98b-4eb1-a95c-06ac622c46ec",
+      "title": "Business Succession Planning",
+      "slug": "business-succession-planning",
+      "url": "/advisory-services/business-succession-planning",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Your business is likely your largest asset. We help owners across Boston and surrounding communities design succession plans that protect value, preserve.",
+      "featuredImageUrl": "/assets/cpt/0bc08a98df1e20b0.webp",
+      "updatedAt": "2026-12-11T04:35:29.268Z"
+    },
+    {
+      "id": "88456b73-461c-4246-b452-1a4689b07ec4",
+      "title": "Portfolio Management",
+      "slug": "portfolio-management",
+      "url": "/advisory-services/portfolio-management",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Disciplined, tax-aware portfolio management built around your goals, not market noise.",
+      "featuredImageUrl": "/assets/cpt/ca8dcb91fcd120b4.webp",
+      "updatedAt": "2026-12-11T04:35:33.740Z"
+    },
+    {
+      "id": "88a38426-95d1-4d23-aa4c-5fcae572b3d7",
+      "title": "Education Planning",
+      "slug": "education-planning",
+      "url": "/advisory-services/education-planning",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Build a disciplined, tax-aware funding strategy for every stage of your family's educational journey.",
+      "featuredImageUrl": "/assets/cpt/77e8b182ce906a19.webp",
+      "updatedAt": "2026-12-11T04:35:31.717Z"
+    },
+    {
+      "id": "4832baa3-d918-4cbd-bec2-1f9d4458e067",
+      "title": "Family Wealth Planning",
+      "slug": "family-wealth-planning",
+      "url": "/advisory-services/family-wealth-planning",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "A boutique advisory practice helping families across Greater Boston build, protect, and transfer wealth with clarity and discipline.",
+      "featuredImageUrl": "/assets/cpt/2acea0eb1155837a.webp",
+      "updatedAt": "2026-12-11T04:35:43.512Z"
+    },
+    {
+      "id": "9041c764-9ba5-437e-8148-cdf1cdf67f7b",
+      "title": "Risk Management",
+      "slug": "risk-management",
+      "url": "/advisory-services/risk-management",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Protect what you have built with disciplined, transparent risk management.",
+      "featuredImageUrl": "/assets/cpt/7647867ef97691db.webp",
+      "updatedAt": "2026-12-11T04:35:48.507Z"
+    },
+    {
+      "id": "d082facd-44a9-4b31-9b4a-0fde3bb14361",
+      "title": "Charitable Giving Strategies",
+      "slug": "charitable-giving-strategies",
+      "url": "/advisory-services/charitable-giving-strategies",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Purposeful philanthropy, engineered for tax efficiency. Meridian Private Wealth helps Boston-area families and professionals align generosity with long-term.",
+      "featuredImageUrl": "/assets/cpt/1205bf647611a124.webp",
+      "updatedAt": "2026-12-11T04:35:49.468Z"
+    }
+  ]
+}

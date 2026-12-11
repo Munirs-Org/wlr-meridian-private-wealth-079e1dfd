@@ -1,0 +1,321 @@
+{
+  "id": "1aa64e21-ede6-4194-aa0c-e6f78e6fdcb0",
+  "title": "Investment Management in Lexington",
+  "slug": "investment-management-lexington",
+  "primaryKeyword": "investment management in lexington",
+  "categoryId": "ebbe2ecd-78ca-4b1c-aff9-df1226a8ca89",
+  "categoryName": "Investment Management",
+  "categorySlug": "investment-management",
+  "tags": [
+    "lexington",
+    "investment-management"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Schedule a Private Consultation",
+      "buttonLink": "/contact?service=Investment%20Management%20in%20Lexington",
+      "buttonText": "Schedule a Private Consultation",
+      "description": "Speak with a Meridian Private Wealth advisor about investment management in Lexington. We will review your current portfolio, identify hidden costs and tax drag, and outline a disciplined strategy built around your goals, with no obligation."
+    },
+    "faqs": [
+      {
+        "answer": "We charge a transparent, asset-based advisory fee that is disclosed in full before you engage, with no commissions, product sales, or hidden fund kickbacks. Your total cost of ownership, including underlying fund expenses, is documented in your Investment Policy Statement.",
+        "question": "What does investment management in Lexington cost with Meridian Private Wealth?"
+      },
+      {
+        "answer": "No. Many Lexington clients begin with a portion of their assets or keep employer plans where they are. We manage what makes sense to consolidate and advise on held-away accounts so your entire financial picture stays coordinated.",
+        "question": "Do I need to transfer all of my accounts to work with you?"
+      },
+      {
+        "answer": "We are an independent, fee-based fiduciary firm. Bank and brokerage representatives often earn commissions or bonuses tied to specific products. Our only revenue source is our advisory fee, which means our incentives are aligned with your portfolio's performance, not product sales.",
+        "question": "How is Meridian different from a bank or brokerage representative in Lexington?"
+      },
+      {
+        "answer": "Yes. Investment management is most powerful when paired with a full retirement plan. We coordinate savings rates, Social Security timing, withdrawal sequencing, and estate considerations so your portfolio directly funds the retirement you have in mind.",
+        "question": "Can you help with retirement planning alongside managing my investments?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Investment%20Management%20in%20Lexington",
+      "ctaText": "Schedule a Private Consultation",
+      "headline": "Investment Management in Lexington",
+      "subheadline": "Boutique investment management built around your goals, not a product shelf. Lexington families, professionals, and business owners trust Meridian Private Wealth for disciplined, transparent portfolio stewardship."
+    },
+    "phone": "+1 (617) 555-0182",
+    "slots": {
+      "heroEyebrow": "Lexington Investment Management",
+      "heroPrimaryCta": "Schedule a Private Consultation",
+      "introParagraph": "Meridian Private Wealth provides investment management in Lexington for individuals, families, and business owners who want a disciplined, transparent approach to growing and preserving wealth. Learn more about our firm on our homepage or reach out directly through our contact page.",
+      "sidebarCtaText": "Speak with a Lexington-focused advisor about your investments today.",
+      "serviceAreaText": "Our advisors work with clients throughout Lexington and the greater Boston area. Visit our Lexington service area page to see how we support local investors, or schedule a private consultation to discuss your portfolio in person or by video.",
+      "heroSecondaryCta": "Explore Our Approach",
+      "sidebarCtaButton": "Schedule a Private Consultation",
+      "sidebarCtaHeading": "Ready for a Clearer Portfolio?",
+      "serviceAreaHeading": "Serving Lexington and Surrounding Communities",
+      "relatedServicesText": "Investment management works best alongside a complete plan. Many Lexington clients pair their portfolio with our retirement planning services in Boston, ensuring savings, Social Security timing, and withdrawal strategy all point in the same direction.",
+      "relatedServicesHeading": "Related Services"
+    },
+    "excerpt": "Boutique investment management built around your goals, not a product shelf. Lexington families, professionals, and business owners trust Meridian Private Wealt",
+    "process": {
+      "steps": [
+        {
+          "title": "Private Discovery Consultation",
+          "stepNumber": 1,
+          "description": "We meet to understand your full financial picture: accounts, income sources, equity compensation, tax exposure, and what your wealth needs to accomplish. No cost, no obligation."
+        },
+        {
+          "title": "Strategy and Investment Policy Statement",
+          "stepNumber": 2,
+          "description": "We deliver a written plan covering target allocation, risk limits, tax strategy, and expected outcomes, so every future decision has a documented reference point."
+        },
+        {
+          "title": "Implementation and Ongoing Stewardship",
+          "stepNumber": 3,
+          "description": "Portfolios are implemented, rebalanced on schedule, and reviewed with you quarterly. As your life and goals evolve, your strategy evolves with them."
+        }
+      ],
+      "headline": "Your Path to Disciplined Investment Management"
+    },
+    "features": [
+      {
+        "title": "Personalized Portfolio Design",
+        "description": "Every Lexington client receives a portfolio built from scratch around their goals, tax situation, and risk tolerance, never a one-size-fits-all model allocation."
+      },
+      {
+        "title": "Tax-Efficient Wealth Management",
+        "description": "We coordinate asset location, tax-loss harvesting, and withdrawal sequencing to keep more of your returns working for you instead of going to the IRS."
+      },
+      {
+        "title": "Transparent, Fiduciary Advice",
+        "description": "As an independent boutique firm, Meridian discloses all costs upfront and answers only to your objectives, with no commissions or product incentives."
+      }
+    ],
+    "overview": [
+      "Investment management in Lexington demands a partner who understands both the discipline of long-term investing and the realities of local wealth. Meridian Private Wealth delivers personalized portfolio management for individuals, families, executives, and business owners across Lexington, combining evidence-based strategy with the attention only a boutique advisory firm can provide.",
+      "Many investors arrive with fragmented accounts, overlapping funds, unnecessary tax drag, and no unifying plan. Our process begins with a full financial inventory and a candid assessment of risk, cost, and alignment. From there, we design a coordinated investment strategy that connects every account, from workplace retirement plans to brokerage and trust assets, to a single, measurable objective.",
+      "Clients choose Meridian for transparency and accountability. You will always know what you own, what it costs, and why it is held. Portfolios are monitored continuously, rebalanced on a disciplined schedule, and adjusted as your life changes, so your wealth strategy evolves with your goals rather than against market noise."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "stats": [
+          {
+            "label": "Fiduciary standard of care on every account",
+            "value": "100%"
+          },
+          {
+            "label": "Direct advisor access, no call centers",
+            "value": "1:1"
+          }
+        ],
+        "bullets": [
+          "Portfolios designed around your full balance sheet, not isolated accounts",
+          "Coordination with employer equity, deferred compensation, and retirement plans",
+          "Tax-aware asset location across taxable and tax-advantaged registrations",
+          "Clear, jargon-free reporting so you always understand your position"
+        ],
+        "eyebrow": "Local Wealth Context",
+        "heading": "Why Lexington Investors Need a Disciplined Investment Strategy",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Lexington is home to a sophisticated community of professionals, executives, physicians, and multi-generational families whose wealth is often spread across employer equity, retirement plans, real estate, and inherited portfolios. Without a unifying strategy, these assets drift: risk accumulates silently, taxes compound unnecessarily, and decisions get made reactively instead of deliberately.",
+          "Meridian Private Wealth addresses this by treating investment management as one thread in a larger financial fabric. Every portfolio decision is evaluated against your retirement timeline, estate intentions, and tax position. The result is a strategy that reflects how Lexington clients actually live and earn, not a generic model allocation pulled off a shelf."
+        ]
+      },
+      {
+        "id": "approach",
+        "stats": [
+          {
+            "label": "Formal portfolio review touchpoints per year",
+            "value": "4x"
+          },
+          {
+            "label": "Typical turnaround on client requests",
+            "value": "24-48h"
+          }
+        ],
+        "bullets": [
+          "Evidence-based, low-cost portfolio construction",
+          "Scheduled rebalancing with documented rationale",
+          "Tax-loss harvesting and asset location optimization",
+          "Quarterly reviews plus on-demand access to your advisor"
+        ],
+        "eyebrow": "How We Manage",
+        "heading": "Our Investment Management Process for Lexington Clients",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Our methodology is deliberately simple to explain and rigorous to execute. We begin with a comprehensive discovery engagement covering income sources, liabilities, tax exposure, liquidity needs, and risk tolerance. Then we construct a diversified portfolio using low-cost, tax-efficient building blocks, sized to your specific goals and time horizon rather than market forecasts.",
+          "Ongoing management is where discipline shows. Accounts are rebalanced on a defined schedule, tax-loss harvesting is applied where appropriate, and every material change is documented and explained before it happens. Lexington clients receive proactive reviews and direct access to the advisor managing their money, ensuring decisions are never made in a vacuum."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "table": {
+          "rows": [
+            [
+              "Investment Policy Statement",
+              "Defines objectives, risk limits, and rules of engagement",
+              "Annually or upon major life change"
+            ],
+            [
+              "Consolidated Allocation Report",
+              "Single view of all accounts and true risk exposure",
+              "Quarterly"
+            ],
+            [
+              "Tax-Efficiency Action Plan",
+              "Identifies harvesting, location, and withdrawal opportunities",
+              "Annually, pre-tax season"
+            ],
+            [
+              "Retirement Income Projection",
+              "Maps portfolio value to lifetime spending needs",
+              "Semi-annually"
+            ]
+          ],
+          "headers": [
+            "Deliverable",
+            "Purpose",
+            "Review Cadence"
+          ]
+        },
+        "bullets": [
+          "Written Investment Policy Statement tailored to your goals",
+          "Consolidated reporting across all held-away and managed accounts",
+          "Annual tax-efficiency review with your CPA, on request",
+          "Retirement income projections updated as circumstances change"
+        ],
+        "eyebrow": "What You Receive",
+        "heading": "Deliverables and Measurable Outcomes of Working With Meridian",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Engagements with Meridian Private Wealth produce tangible, reviewable deliverables. Every Lexington client receives a written Investment Policy Statement, a consolidated net-worth and allocation report, a tax-efficiency action plan, and a retirement income projection that shows exactly how the portfolio funds your future. These documents become the benchmark against which progress is measured.",
+          "Because we are independent, our recommendations answer only to your objectives. Clients typically see reduced portfolio costs, lower realized tax drag, and a clearer line of sight from today's balances to tomorrow's goals. When markets move, you receive context and perspective, not panic, because the plan was built to absorb volatility from day one."
+        ]
+      },
+      {
+        "id": "criteria",
+        "stats": [
+          {
+            "label": "Commissions or product sales incentives",
+            "value": "0"
+          },
+          {
+            "label": "Fee transparency disclosed before engagement",
+            "value": "Full"
+          }
+        ],
+        "bullets": [
+          "Confirm fee-only, fiduciary status in writing",
+          "Ask for the firm's total cost of ownership, including fund expenses",
+          "Verify who manages your portfolio and how often they review it",
+          "Request sample reports before signing anything"
+        ],
+        "eyebrow": "Choosing Wisely",
+        "heading": "How to Evaluate an Investment Manager in Lexington",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not all advisory relationships are structured the same way. Before committing, Lexington investors should confirm three things: whether the firm is a fee-only fiduciary, how compensation is calculated and disclosed, and who actually manages the portfolio day to day. Firms that sell products or earn commissions on trades face incentives that can quietly conflict with your outcomes.",
+          "Meridian Private Wealth operates as an independent, fee-based fiduciary advisor. Our revenue comes from transparent advisory fees, never from product sales or hidden fund kickbacks. We encourage prospective clients to compare us against any alternative on cost clarity, investment philosophy, and advisor accessibility, and we are happy to provide the documentation to make that comparison straightforward."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boston, Massachusetts, United States",
+      "Cambridge",
+      "Brookline",
+      "Newton",
+      "Wellesley",
+      "Lexington",
+      "Concord",
+      "Winchester",
+      "Massachusetts"
+    ],
+    "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in Lexington",
+        "href": "/service-areas/lexington",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "Lexington",
+      "href": "/service-areas/lexington"
+    }
+  },
+  "featuredImageUrl": "/assets/images/02-mu3voe02mw-lzljh6rcg03ba801yvt-jywtxkdo6zh75ipgk5z3q4fnltz5-j8xncs0hahfjrelkmhedzqczod0w-kdjha5j7njfhu-vh-ehwatbujgmlgdem9z03h4uai6p2zaigeehlw0ovya2ig7fqbg2b6gwhdg-nz0cpcxo0dw8fzbitdtr9jkk3l4-088c33b1ff82.jpg",
+  "seoMetadata": {
+    "h1": "Investment Management in Lexington",
+    "firstH2": "Explore Investment Management In Lexington",
+    "schemas": [
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app/local-services/investment-management-lexington",
+        "name": "Investment Management in Lexington",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Meridian Private Wealth",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (617) 555-0182"
+        },
+        "description": "Discover investment management in lexington with Meridian Private Wealth. Providing trusted solutions and prompt turnaround across Boston. Call today.",
+        "serviceType": "investment management in lexington"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What does investment management in Lexington cost with Meridian Private Wealth?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We charge a transparent, asset-based advisory fee that is disclosed in full before you engage, with no commissions, product sales, or hidden fund kickbacks. Your total cost of ownership, including underlying fund expenses, is documented in your Investment Policy Statement.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need to transfer all of my accounts to work with you?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No. Many Lexington clients begin with a portion of their assets or keep employer plans where they are. We manage what makes sense to consolidate and advise on held-away accounts so your entire financial picture stays coordinated.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How is Meridian different from a bank or brokerage representative in Lexington?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We are an independent, fee-based fiduciary firm. Bank and brokerage representatives often earn commissions or bonuses tied to specific products. Our only revenue source is our advisory fee, which means our incentives are aligned with your portfolio's performance, not product sales.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you help with retirement planning alongside managing my investments?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Investment management is most powerful when paired with a full retirement plan. We coordinate savings rates, Social Security timing, withdrawal sequencing, and estate considerations so your portfolio directly funds the retirement you have in mind.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app",
+        "name": "Meridian Private Wealth",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (617) 555-0182",
+        "description": "Discover investment management in lexington with Meridian Private Wealth. Providing trusted solutions and prompt turnaround across Boston. Call today."
+      }
+    ],
+    "metaTitle": "Meridian | Investment Management In Lexington (HQ) |...",
+    "keywordDensity": 1.34,
+    "primaryKeyword": "investment management in lexington",
+    "metaDescription": "Discover investment management in lexington with Meridian Private Wealth. Providing trusted solutions and prompt turnaround across Boston. Call today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:35:22.531Z"
+}

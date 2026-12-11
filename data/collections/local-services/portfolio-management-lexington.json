@@ -1,0 +1,156 @@
+{
+  "id": "99a35fb6-fbf0-4176-b91a-b964a87ee1b8",
+  "title": "Portfolio Management in Lexington",
+  "slug": "portfolio-management-lexington",
+  "primaryKeyword": "portfolio management in lexington",
+  "categoryId": "6c2dcced-361f-4402-9097-ecac0341a5d7",
+  "categoryName": "Portfolio Management",
+  "categorySlug": "portfolio-management",
+  "tags": [
+    "lexington",
+    "portfolio-management"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Schedule a Private Consultation",
+      "buttonLink": "/contact?service=Portfolio%20Management%20in%20Lexington",
+      "buttonText": "Schedule a Private Consultation",
+      "description": "..."
+    },
+    "faqs": [
+      4
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Portfolio%20Management%20in%20Lexington",
+      "ctaText": "Schedule a Private Consultation",
+      "headline": "Portfolio Management in Lexington",
+      "subheadline": "..."
+    },
+    "phone": "+1 (617) 555-0182",
+    "slots": {},
+    "excerpt": "...",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Scope Review",
+          "stepNumber": 1,
+          "description": "Share your goals for portfolio management in lexington by phone or quote form so Meridian Private Wealth can recommend the exact right scope and timeline."
+        },
+        {
+          "title": "Precision Execution",
+          "stepNumber": 2,
+          "description": "Our specialists complete every stage of portfolio management in lexington using proven methods, clean preparation, and verified quality checks."
+        },
+        {
+          "title": "Final Walkthrough & Follow-Through",
+          "stepNumber": 3,
+          "description": "Review the finished results together with care recommendations and direct ongoing support from Meridian Private Wealth."
+        }
+      ],
+      "headline": "How Our Portfolio Management in Lexington Process Works"
+    },
+    "features": [
+      3
+    ],
+    "overview": [
+      "Meridian Private Wealth delivers specialized portfolio management in lexington in Lexington. Every engagement starts with a thorough evaluation so the scope, materials, and timeline match your exact goals.",
+      "Our team focuses on measurable quality, clean preparation, and lasting results tailored to wealth management, financial advisory & investment planning — meridian private wealth is a boutique financial advisory firm providing personalized wealth management and comprehensive financial planning solutions. we help individuals, families, business owners, and professionals navigate complex financial decisions through long-term investment strategies, retirement planning, estate planning coordination, and tax-efficient wealth management. our approach emphasizes transparency, disciplined decision-making, personalized service, and building lasting client relationships aligned with individual financial goals., giving you a straightforward path from initial request to final walkthrough."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "eyebrow": "Local Service Context",
+        "heading": "Explore Portfolio Management In Lexington",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Meridian Private Wealth delivers specialized portfolio management in lexington in Lexington. Every engagement starts with a thorough evaluation so the scope, materials, and timeline match your exact goals.",
+          "Our team focuses on measurable quality, clean preparation, and lasting results tailored to wealth management, financial advisory & investment planning — meridian private wealth is a boutique financial advisory firm providing personalized wealth management and comprehensive financial planning solutions. we help individuals, families, business owners, and professionals navigate complex financial decisions through long-term investment strategies, retirement planning, estate planning coordination, and tax-efficient wealth management. our approach emphasizes transparency, disciplined decision-making, personalized service, and building lasting client relationships aligned with individual financial goals., giving you a straightforward path from initial request to final walkthrough."
+        ]
+      },
+      {
+        "id": "key-dimensions",
+        "bullets": [
+          "undefined: undefined"
+        ],
+        "eyebrow": "Key Scope",
+        "heading": "Portfolio Management in Lexington Breakdown & Deliverables",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Every portfolio management in lexington engagement with Meridian Private Wealth aligns technical execution, measurable controls, and clear documentation around your goals."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boston, Massachusetts, United States",
+      "Cambridge",
+      "Brookline",
+      "Newton",
+      "Wellesley",
+      "Lexington",
+      "Concord",
+      "Winchester",
+      "Massachusetts"
+    ],
+    "featuredImageUrl": null,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in Lexington",
+        "href": "/service-areas/lexington",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "Lexington",
+      "href": "/service-areas/lexington"
+    }
+  },
+  "featuredImageUrl": null,
+  "seoMetadata": {
+    "h1": "Portfolio Management in Lexington",
+    "firstH2": "Explore Portfolio Management In Lexington",
+    "schemas": [
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app/local-services/portfolio-management-lexington",
+        "name": "Portfolio Management in Lexington",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Meridian Private Wealth",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (617) 555-0182"
+        },
+        "description": "Discover portfolio management in lexington with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Call today.",
+        "serviceType": "portfolio management in lexington"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Frequently Asked Question",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Detailed answer information.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app",
+        "name": "Meridian Private Wealth",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (617) 555-0182",
+        "description": "Discover portfolio management in lexington with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Call today."
+      }
+    ],
+    "metaTitle": "Portfolio Management In Lexington by Meridian - HQ |...",
+    "keywordDensity": 9,
+    "primaryKeyword": "portfolio management in lexington",
+    "metaDescription": "Discover portfolio management in lexington with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Call today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:37:22.419Z"
+}

@@ -1,0 +1,291 @@
+{
+  "id": "84e68b80-9455-4dc5-b921-d0280b225452",
+  "title": "Investment Management",
+  "slug": "investment-management",
+  "primaryKeyword": "investment management",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Schedule a Private Consultation",
+      "buttonLink": "/contact?service=Investment%20Management",
+      "buttonText": "Schedule a Private Consultation",
+      "description": "Start with a complimentary, no-obligation conversation about your portfolio and goals. Discover how disciplined investment management from Meridian Private Wealth can bring clarity and confidence to your financial future."
+    },
+    "faqs": [
+      {
+        "answer": "We work with a deliberately limited client base so each relationship receives genuine attention. Minimums vary by service level, and the best first step is a complimentary consultation to determine whether our investment management approach fits your situation.",
+        "question": "What is the minimum relationship size for investment management at Meridian Private Wealth?"
+      },
+      {
+        "answer": "Meridian Private Wealth is fee-only and fiduciary. Our compensation comes exclusively from a transparent advisory fee based on assets under management. We receive no commissions or product incentives, so recommendations remain fully aligned with your interests.",
+        "question": "How are your fees structured?"
+      },
+      {
+        "answer": "Yes. Investment decisions frequently intersect with tax planning and estate strategy. We regularly collaborate with outside CPAs and attorneys across the Boston area to ensure your portfolio supports your broader financial plan.",
+        "question": "Do you coordinate with my existing CPA or estate attorney?"
+      },
+      {
+        "answer": "We serve clients throughout Boston, Massachusetts, and the surrounding communities of Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, and Winchester, with both in-person and virtual meeting options.",
+        "question": "Which areas do you serve?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Investment%20Management",
+      "ctaText": "Schedule a Private Consultation",
+      "headline": "Investment Management",
+      "subheadline": "Disciplined, personalized investment management for individuals, families, and business owners across Boston and surrounding communities. Transparent strategies built around your goals, not products."
+    },
+    "phone": "+1 (617) 555-0182",
+    "slots": {
+      "heroTitle": "Investment Management",
+      "heroEyebrow": "Advisory Services",
+      "relatedLink1": "Wealth Management (/wealth-management)",
+      "relatedLink2": "Retirement Planning (/advisory-services/retirement-planning)",
+      "relatedLink3": "Contact Our Team (/contact)",
+      "introParagraph": "Meridian Private Wealth provides investment management rooted in discipline, transparency, and long-term thinking. Explore how our approach serves clients throughout Boston, Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, and Winchester.",
+      "heroSubheadline": "Disciplined, personalized investment management for individuals, families, and business owners across Boston and surrounding communities. Transparent strategies built around your goals, not products.",
+      "relatedLinksLabel": "Related Services"
+    },
+    "excerpt": "Disciplined, personalized investment management for individuals, families, and business owners across Boston and surrounding communities. Transparent strategies",
+    "process": {
+      "steps": [
+        {
+          "title": "Discovery and Goal Mapping",
+          "stepNumber": 1,
+          "description": "We begin with a private consultation to understand your finances, priorities, and constraints, producing a written investment policy statement that governs every future decision."
+        },
+        {
+          "title": "Portfolio Construction",
+          "stepNumber": 2,
+          "description": "Your advisor designs a diversified, tax-aware allocation across all account types, consolidating fragmented holdings into one coherent, purpose-built strategy."
+        },
+        {
+          "title": "Ongoing Stewardship",
+          "stepNumber": 3,
+          "description": "We monitor continuously, rebalance on disciplined thresholds, harvest tax opportunities, and meet quarterly to review performance against your personal objectives."
+        }
+      ],
+      "headline": "How Our Investment Management Process Works"
+    },
+    "features": [
+      {
+        "title": "Personalized Portfolio Design",
+        "description": "No templated models. Every allocation is built from your documented goals, risk tolerance, tax profile, and time horizon, then adjusted as life changes."
+      },
+      {
+        "title": "Tax-Efficient Execution",
+        "description": "Asset location, loss harvesting, and careful withdrawal sequencing work together to keep more of your returns after taxes year after year."
+      },
+      {
+        "title": "Direct Advisor Access",
+        "description": "Work with the same advisor who knows your full financial picture. Quarterly reviews plus direct access between scheduled meetings."
+      }
+    ],
+    "overview": [
+      "Investment management at Meridian Private Wealth is a disciplined, research-driven practice designed to grow and protect wealth over full market cycles. We serve clients throughout Boston, Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, and Winchester with portfolios tailored to each household's risk tolerance, time horizon, and tax situation.",
+      "Many investors arrive with fragmented accounts, overlapping funds, and no unifying strategy. Our advisory process consolidates everything into one coherent plan, combining long-term asset allocation, tax-efficient rebalancing, and ongoing performance review so every dollar works toward a clearly defined objective.",
+      "As a boutique firm, we deliberately limit our client roster to deliver genuine personal attention. Clients receive direct access to their advisor, transparent fee structures, and measurable outcomes reported against their own goals rather than generic market benchmarks alone."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Unified strategy across all accounts",
+            "value": "1"
+          },
+          {
+            "label": "Fee transparency, no commissions",
+            "value": "100%"
+          },
+          {
+            "label": "Core planning disciplines integrated",
+            "value": "4"
+          }
+        ],
+        "bullets": [
+          "Written investment policy statement for every client",
+          "Consolidated view across all account types",
+          "Rules-based rebalancing instead of emotional timing",
+          "Tax-aware trade sequencing to reduce annual drag"
+        ],
+        "eyebrow": "The Starting Point",
+        "heading": "Why Professional Investment Management Matters",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Most self-directed portfolios suffer from the same structural problems: performance chasing, unmanaged concentration in employer stock, and tax drag from frequent trading. Without a disciplined framework, even well-funded accounts drift away from their intended purpose and underperform the very markets they track.",
+          "Professional investment management replaces reactive decision-making with a written policy. We define your target allocation, document the rules for rebalancing, and establish how every account, from brokerage to retirement plan, contributes to the whole. This structure removes emotion from the process and keeps your strategy aligned through changing market conditions."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Portfolio Design",
+              "Custom allocation built on documented goals and risk tolerance"
+            ],
+            [
+              "Ongoing Monitoring",
+              "Continuous oversight with threshold-based rebalancing"
+            ],
+            [
+              "Tax Management",
+              "Asset location, loss harvesting, and withdrawal sequencing"
+            ],
+            [
+              "Reporting",
+              "Quarterly performance reviews against your personal benchmarks"
+            ]
+          ],
+          "headers": [
+            "Service Element",
+            "What You Receive"
+          ]
+        },
+        "bullets": [
+          "Custom asset allocation mapped to personal risk profile",
+          "Threshold-based rebalancing, not calendar guesswork",
+          "Tax-loss harvesting and asset location strategies",
+          "Coordination with CPAs and estate counsel"
+        ],
+        "eyebrow": "How We Build",
+        "heading": "Our Portfolio Construction and Monitoring Framework",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every portfolio begins with a discovery process covering income needs, liquidity requirements, tax exposure, and legacy intentions. From there we design a diversified allocation across equities, fixed income, and complementary asset classes, calibrated to your documented risk profile rather than a one-size-fits-all model.",
+          "Ongoing management is where boutique service shows its value. We monitor positions continuously, rebalance on disciplined thresholds, harvest tax losses where appropriate, and coordinate with your CPA or estate attorney when portfolio decisions intersect with broader planning. Clients in Boston, Wellesley, and Lexington receive quarterly reviews plus direct advisor access between meetings."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Formal performance reviews",
+            "value": "Quarterly"
+          },
+          {
+            "label": "Portfolio monitoring cadence",
+            "value": "Daily"
+          },
+          {
+            "label": "Standard of client care",
+            "value": "Fiduciary"
+          }
+        ],
+        "eyebrow": "What You Gain",
+        "heading": "Measurable Outcomes of Disciplined Management",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "The value of investment management shows up in concrete ways: lower realized tax bills, reduced portfolio volatility, and a clear line of sight from today's balances to retirement income, education funding, or business exit proceeds. We report progress in the terms that matter to you, not abstract index comparisons.",
+          "Clients consistently tell us the greatest benefit is confidence. Knowing a documented strategy governs every position, and that a fiduciary advisor is watching it daily, frees families and professionals across Greater Boston to focus on their work and lives rather than market headlines."
+        ]
+      },
+      {
+        "id": "criteria",
+        "bullets": [
+          "Confirm fee-only, fiduciary compensation structure",
+          "Ask who manages the portfolio day to day",
+          "Request a sample performance report before signing",
+          "Understand how tax efficiency is handled"
+        ],
+        "eyebrow": "Choosing Well",
+        "heading": "What to Look for in an Investment Management Partner",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not all advisory relationships are structured the same way. Some firms sell commissioned products; others charge hidden wrap fees on top of underlying fund expenses. We encourage every prospective client to ask pointed questions about fee structure, fiduciary status, and how portfolio decisions are actually made before committing.",
+          "Meridian Private Wealth operates as a fee-only fiduciary, meaning our compensation comes solely from transparent advisory fees and our recommendations must serve your best interests. That structure, combined with a deliberately small client base, is what allows the depth of personalized investment management we deliver across Boston and the surrounding communities."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boston, Massachusetts, United States",
+      "Cambridge",
+      "Brookline",
+      "Newton",
+      "Wellesley",
+      "Lexington",
+      "Concord",
+      "Winchester",
+      "Massachusetts"
+    ],
+    "featuredImageUrl": "/assets/cpt/849170920022b594.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "/assets/cpt/849170920022b594.webp",
+  "seoMetadata": {
+    "h1": "Investment Management",
+    "firstH2": "Explore Investment Management",
+    "schemas": [
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app/advisory-services/investment-management",
+        "name": "Investment Management",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Meridian Private Wealth",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (617) 555-0182"
+        },
+        "description": "Discover investment management with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Contact us now.",
+        "serviceType": "investment management"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is the minimum relationship size for investment management at Meridian Private Wealth?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We work with a deliberately limited client base so each relationship receives genuine attention. Minimums vary by service level, and the best first step is a complimentary consultation to determine whether our investment management approach fits your situation.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How are your fees structured?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Meridian Private Wealth is fee-only and fiduciary. Our compensation comes exclusively from a transparent advisory fee based on assets under management. We receive no commissions or product incentives, so recommendations remain fully aligned with your interests.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you coordinate with my existing CPA or estate attorney?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Investment decisions frequently intersect with tax planning and estate strategy. We regularly collaborate with outside CPAs and attorneys across the Boston area to ensure your portfolio supports your broader financial plan.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which areas do you serve?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We serve clients throughout Boston, Massachusetts, and the surrounding communities of Cambridge, Brookline, Newton, Wellesley, Lexington, Concord, and Winchester, with both in-person and virtual meeting options.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-meridian-private-wealth-079e1dfd.vercel.app",
+        "name": "Meridian Private Wealth",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (617) 555-0182",
+        "description": "Discover investment management with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Contact us now."
+      }
+    ],
+    "metaTitle": "Investment Management | Meridian Private Wealth HQ |...",
+    "keywordDensity": 2.72,
+    "primaryKeyword": "investment management",
+    "metaDescription": "Discover investment management with Meridian Private Wealth. Featuring verified standards and dedicated client care in Boston. Contact us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:35:00.368Z"
+}
